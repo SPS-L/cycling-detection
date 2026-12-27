@@ -1,0 +1,14 @@
+rating_Mvar,loop,solution,phase,z1,z2,voltage_pu,violation_1,violation_2,end_of_run
+30,plain loop,1,plain loop,0,0,0.970000,0.250000,0.250000,limit of 1000 solutions
+30,plain loop,2,plain loop,1,1,1.031915,0.297872,0.297872,limit of 1000 solutions
+30,proposed method,1,up to the detection,0,0,0.970000,0.250000,0.250000,converged
+30,proposed method,2,up to the detection,1,1,1.031915,0.297872,0.297872,converged
+30,proposed method,3,continuation,0,0,0.970000,0.250000,0.250000,converged
+30,proposed method,4,continuation,1,0,1.000000,0.000000,0.000000,converged
+58.25,plain loop,1,plain loop,0,0,0.970000,0.250000,0.250000,limit of 1000 solutions
+58.25,plain loop,2,plain loop,1,1,1.097912,1.947805,1.947805,limit of 1000 solutions
+58.25,proposed method,1,up to the detection,0,0,0.970000,0.250000,0.250000,held
+58.25,proposed method,2,up to the detection,1,1,1.097912,1.947805,1.947805,held
+58.25,proposed method,3,continuation,0,0,0.970000,0.249999,0.249999,held
+58.25,proposed method,4,continuation,1,0,1.030000,0.250000,0.000000,held
+58.25,proposed method,5,hold,1,0,1.030000,0.250000,0.000000,held

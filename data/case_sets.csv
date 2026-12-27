@@ -1,0 +1,2767 @@
+set,draw,network,case,class
+A,,Nordic,A1,cycling
+A,,Nordic,A1-equal,cycling
+A,,Nordic,A1-equal-wide,converging
+A,,Nordic,A1-wide,converging
+A,,Nordic,A2,cycling
+A,,Nordic,A2-wide,converging
+A,,Nordic,A3,cycling
+A,,Nordic,A3-wide,converging
+A,,Nordic,B1,cycling
+A,,Nordic,B1-wide,converging
+A,,Nordic,B2,cycling
+A,,Nordic,B2-wide,converging
+A,,Nordic,C1,cycling
+A,,Nordic,C1-wide,converging
+A,,Nordic,C2,cycling
+A,,Nordic,C2-wide,converging
+A,,Nordic,D1,cycling
+A,,Nordic,D1-wide,converging
+A,,Nordic,D2,cycling
+A,,Nordic,D2-wide,converging
+A,,Nordic,D3,cycling
+A,,Nordic,D3-wide,converging
+A,,Nordic,E1,cycling
+A,,Nordic,E1-wide,converging
+A,,Nordic,E2,cycling
+A,,Nordic,E2-wide,converging
+A,,Nordic,H1,cycling
+A,,Nordic,H1-wide,converging
+A,,Nordic,N1,cycling
+A,,Nordic,N1-wide,converging
+A,,Nordic,N2,cycling
+A,,Nordic,N2-wide,converging
+A,,Nordic,N3,cycling
+A,,Nordic,N3-wide,converging
+A,,large,A1,cycling
+A,,large,A1-equal,cycling
+A,,large,A1-equal-wide,converging
+A,,large,A1-wide,converging
+A,,large,A3,cycling
+A,,large,A3-wide,converging
+A,,large,B1,cycling
+A,,large,B1-wide,converging
+A,,large,B2,cycling
+A,,large,B2-wide,converging
+A,,large,C1,cycling
+A,,large,C1-wide,converging
+A,,large,C2,cycling
+A,,large,C2-wide,converging
+A,,large,D1,cycling
+A,,large,D1-wide,converging
+A,,large,D2,cycling
+A,,large,D2-wide,converging
+A,,large,D3,cycling
+A,,large,D3-wide,converging
+A,,large,E1,cycling
+A,,large,E1-wide,converging
+A,,large,E2,cycling
+A,,large,E2-wide,converging
+A,,large,H1,cycling
+A,,large,H1-wide,converging
+A,,large,N1,cycling
+A,,large,N1-wide,converging
+A,,large,N2,cycling
+A,,large,N2-wide,converging
+A,,large,N3,cycling
+A,,large,N3-wide,converging
+B,,Nordic,0,converging
+B,,Nordic,1,cycling
+B,,Nordic,2,converging
+B,,Nordic,3,converging
+B,,Nordic,4,excluded
+B,,Nordic,5,converging
+B,,Nordic,6,converging
+B,,Nordic,7,converging
+B,,Nordic,8,converging
+B,,Nordic,9,converging
+B,,Nordic,10,converging
+B,,Nordic,11,converging
+B,,Nordic,12,converging
+B,,Nordic,13,converging
+B,,Nordic,14,converging
+B,,Nordic,15,converging
+B,,Nordic,16,cycling
+B,,Nordic,17,converging
+B,,Nordic,18,excluded
+B,,Nordic,19,cycling
+B,,Nordic,20,converging
+B,,Nordic,21,converging
+B,,Nordic,22,converging
+B,,Nordic,23,converging
+B,,Nordic,24,excluded
+B,,Nordic,25,converging
+B,,Nordic,26,cycling
+B,,Nordic,27,converging
+B,,Nordic,28,cycling
+B,,Nordic,29,converging
+B,,Nordic,30,converging
+B,,Nordic,31,converging
+B,,Nordic,32,converging
+B,,Nordic,33,converging
+B,,Nordic,34,converging
+B,,Nordic,35,converging
+B,,Nordic,36,converging
+B,,Nordic,37,converging
+B,,Nordic,38,converging
+B,,Nordic,39,converging
+B,,Nordic,40,converging
+B,,Nordic,41,converging
+B,,Nordic,42,cycling
+B,,Nordic,43,converging
+B,,Nordic,44,converging
+B,,Nordic,45,converging
+B,,Nordic,46,converging
+B,,Nordic,47,converging
+B,,Nordic,48,excluded
+B,,Nordic,49,converging
+B,,Nordic,50,converging
+B,,Nordic,51,converging
+B,,Nordic,52,converging
+B,,Nordic,53,cycling
+B,,Nordic,54,converging
+B,,Nordic,55,converging
+B,,Nordic,56,cycling
+B,,Nordic,57,cycling
+B,,Nordic,58,converging
+B,,Nordic,59,converging
+B,,Nordic,60,converging
+B,,Nordic,61,converging
+B,,Nordic,62,converging
+B,,Nordic,63,converging
+B,,Nordic,64,converging
+B,,Nordic,65,converging
+B,,Nordic,66,cycling
+B,,Nordic,67,converging
+B,,Nordic,68,cycling
+B,,Nordic,69,excluded
+B,,Nordic,70,converging
+B,,Nordic,71,converging
+B,,Nordic,72,cycling
+B,,Nordic,73,converging
+B,,Nordic,74,converging
+B,,Nordic,75,converging
+B,,Nordic,76,converging
+B,,Nordic,77,converging
+B,,Nordic,78,converging
+B,,Nordic,79,converging
+B,,Nordic,80,cycling
+B,,Nordic,81,converging
+B,,Nordic,82,converging
+B,,Nordic,83,cycling
+B,,Nordic,84,converging
+B,,Nordic,85,excluded
+B,,Nordic,86,cycling
+B,,Nordic,87,converging
+B,,Nordic,88,converging
+B,,Nordic,89,cycling
+B,,Nordic,90,converging
+B,,Nordic,91,converging
+B,,Nordic,92,converging
+B,,Nordic,93,cycling
+B,,Nordic,94,converging
+B,,Nordic,95,cycling
+B,,Nordic,96,converging
+B,,Nordic,97,converging
+B,,Nordic,98,converging
+B,,Nordic,99,converging
+B,,Nordic,100,excluded
+B,,Nordic,101,converging
+B,,Nordic,102,converging
+B,,Nordic,103,cycling
+B,,Nordic,104,cycling
+B,,Nordic,105,converging
+B,,Nordic,106,excluded
+B,,Nordic,107,converging
+B,,Nordic,108,cycling
+B,,Nordic,109,converging
+B,,Nordic,110,excluded
+B,,Nordic,111,converging
+B,,Nordic,112,converging
+B,,Nordic,113,converging
+B,,Nordic,114,converging
+B,,Nordic,115,converging
+B,,Nordic,116,cycling
+B,,Nordic,117,converging
+B,,Nordic,118,cycling
+B,,Nordic,119,converging
+B,,Nordic,120,converging
+B,,Nordic,121,converging
+B,,Nordic,122,converging
+B,,Nordic,123,converging
+B,,Nordic,124,converging
+B,,Nordic,125,converging
+B,,Nordic,126,converging
+B,,Nordic,127,cycling
+B,,Nordic,128,converging
+B,,Nordic,129,cycling
+B,,Nordic,130,converging
+B,,Nordic,131,cycling
+B,,Nordic,132,converging
+B,,Nordic,133,cycling
+B,,Nordic,134,converging
+B,,Nordic,135,converging
+B,,Nordic,136,cycling
+B,,Nordic,137,excluded
+B,,Nordic,138,converging
+B,,Nordic,139,converging
+B,,Nordic,140,converging
+B,,Nordic,141,converging
+B,,Nordic,142,cycling
+B,,Nordic,143,converging
+B,,Nordic,144,converging
+B,,Nordic,145,excluded
+B,,Nordic,146,converging
+B,,Nordic,147,cycling
+B,,Nordic,148,converging
+B,,Nordic,149,converging
+B,,Nordic,150,cycling
+B,,Nordic,151,converging
+B,,Nordic,152,converging
+B,,Nordic,153,cycling
+B,,Nordic,154,excluded
+B,,Nordic,155,converging
+B,,Nordic,156,converging
+B,,Nordic,157,converging
+B,,Nordic,158,cycling
+B,,Nordic,159,converging
+B,,Nordic,160,cycling
+B,,Nordic,161,converging
+B,,Nordic,162,cycling
+B,,Nordic,163,cycling
+B,,Nordic,164,cycling
+B,,Nordic,165,converging
+B,,Nordic,166,excluded
+B,,Nordic,167,excluded
+B,,Nordic,168,converging
+B,,Nordic,169,converging
+B,,Nordic,170,converging
+B,,Nordic,171,converging
+B,,Nordic,172,converging
+B,,Nordic,173,cycling
+B,,Nordic,174,excluded
+B,,Nordic,175,converging
+B,,Nordic,176,converging
+B,,Nordic,177,converging
+B,,Nordic,178,converging
+B,,Nordic,179,converging
+B,,Nordic,180,converging
+B,,Nordic,181,converging
+B,,Nordic,182,converging
+B,,Nordic,183,converging
+B,,Nordic,184,converging
+B,,Nordic,185,excluded
+B,,Nordic,186,cycling
+B,,Nordic,187,converging
+B,,Nordic,188,cycling
+B,,Nordic,189,converging
+B,,Nordic,190,converging
+B,,Nordic,191,converging
+B,,Nordic,192,cycling
+B,,Nordic,193,converging
+B,,Nordic,194,converging
+B,,Nordic,195,converging
+B,,Nordic,196,converging
+B,,Nordic,197,converging
+B,,Nordic,198,converging
+B,,Nordic,199,cycling
+B,,Nordic,200,converging
+B,,Nordic,201,excluded
+B,,Nordic,202,converging
+B,,Nordic,203,converging
+B,,Nordic,204,converging
+B,,Nordic,205,converging
+B,,Nordic,206,cycling
+B,,Nordic,207,converging
+B,,Nordic,208,cycling
+B,,Nordic,209,converging
+B,,Nordic,210,converging
+B,,Nordic,211,cycling
+B,,Nordic,212,converging
+B,,Nordic,213,cycling
+B,,Nordic,214,converging
+B,,Nordic,215,converging
+B,,Nordic,216,converging
+B,,Nordic,217,converging
+B,,Nordic,218,converging
+B,,Nordic,219,converging
+B,,Nordic,220,cycling
+B,,Nordic,221,converging
+B,,Nordic,222,excluded
+B,,Nordic,223,converging
+B,,Nordic,224,converging
+B,,Nordic,225,converging
+B,,Nordic,226,cycling
+B,,Nordic,227,cycling
+B,,Nordic,228,converging
+B,,Nordic,229,excluded
+B,,Nordic,230,converging
+B,,Nordic,231,converging
+B,,Nordic,232,converging
+B,,Nordic,233,converging
+B,,Nordic,234,converging
+B,,Nordic,235,converging
+B,,Nordic,236,converging
+B,,Nordic,237,converging
+B,,Nordic,238,converging
+B,,Nordic,239,converging
+B,,Nordic,240,converging
+B,,Nordic,241,converging
+B,,Nordic,242,converging
+B,,Nordic,243,converging
+B,,Nordic,244,converging
+B,,Nordic,245,excluded
+B,,Nordic,246,converging
+B,,Nordic,247,converging
+B,,Nordic,248,excluded
+B,,Nordic,249,converging
+B,,Nordic,250,converging
+B,,Nordic,251,cycling
+B,,Nordic,252,converging
+B,,Nordic,253,cycling
+B,,Nordic,254,cycling
+B,,Nordic,255,converging
+B,,Nordic,256,excluded
+B,,Nordic,257,converging
+B,,Nordic,258,converging
+B,,Nordic,259,converging
+B,,Nordic,260,excluded
+B,,Nordic,261,converging
+B,,Nordic,262,cycling
+B,,Nordic,263,converging
+B,,Nordic,264,converging
+B,,Nordic,265,converging
+B,,Nordic,266,cycling
+B,,Nordic,267,converging
+B,,Nordic,268,converging
+B,,Nordic,269,converging
+B,,Nordic,270,converging
+B,,Nordic,271,converging
+B,,Nordic,272,excluded
+B,,Nordic,273,converging
+B,,Nordic,274,converging
+B,,Nordic,275,excluded
+B,,Nordic,276,cycling
+B,,Nordic,277,cycling
+B,,Nordic,278,converging
+B,,Nordic,279,converging
+B,,Nordic,280,cycling
+B,,Nordic,281,excluded
+B,,Nordic,282,converging
+B,,Nordic,283,converging
+B,,Nordic,284,converging
+B,,Nordic,285,cycling
+B,,Nordic,286,converging
+B,,Nordic,287,converging
+B,,Nordic,288,converging
+B,,Nordic,289,converging
+B,,Nordic,290,converging
+B,,Nordic,291,converging
+B,,Nordic,292,converging
+B,,Nordic,293,converging
+B,,Nordic,294,converging
+B,,Nordic,295,converging
+B,,Nordic,296,converging
+B,,Nordic,297,converging
+B,,Nordic,298,converging
+B,,Nordic,299,converging
+B,,Nordic,300,converging
+B,,Nordic,301,converging
+B,,Nordic,302,converging
+B,,Nordic,303,excluded
+B,,Nordic,304,converging
+B,,Nordic,305,cycling
+B,,Nordic,306,converging
+B,,Nordic,307,converging
+B,,Nordic,308,converging
+B,,Nordic,309,cycling
+B,,Nordic,310,cycling
+B,,Nordic,311,converging
+B,,Nordic,312,converging
+B,,Nordic,313,cycling
+B,,Nordic,314,converging
+B,,Nordic,315,excluded
+B,,Nordic,316,converging
+B,,Nordic,317,converging
+B,,Nordic,318,converging
+B,,Nordic,319,converging
+B,,Nordic,320,converging
+B,,Nordic,321,converging
+B,,Nordic,322,converging
+B,,Nordic,323,converging
+B,,Nordic,324,cycling
+B,,Nordic,325,cycling
+B,,Nordic,326,converging
+B,,Nordic,327,converging
+B,,Nordic,328,converging
+B,,Nordic,329,converging
+B,,Nordic,330,converging
+B,,Nordic,331,converging
+B,,Nordic,332,cycling
+B,,Nordic,333,converging
+B,,Nordic,334,cycling
+B,,Nordic,335,converging
+B,,Nordic,336,converging
+B,,Nordic,337,converging
+B,,Nordic,338,converging
+B,,Nordic,339,converging
+B,,Nordic,340,excluded
+B,,Nordic,341,cycling
+B,,Nordic,342,converging
+B,,Nordic,343,cycling
+B,,Nordic,344,converging
+B,,Nordic,345,converging
+B,,Nordic,346,converging
+B,,Nordic,347,converging
+B,,Nordic,348,converging
+B,,Nordic,349,excluded
+B,,Nordic,350,excluded
+B,,Nordic,351,converging
+B,,Nordic,352,excluded
+B,,Nordic,353,excluded
+B,,Nordic,354,excluded
+B,,Nordic,355,converging
+B,,Nordic,356,converging
+B,,Nordic,357,converging
+B,,Nordic,358,converging
+B,,Nordic,359,converging
+B,,Nordic,360,cycling
+B,,Nordic,361,converging
+B,,Nordic,362,converging
+B,,Nordic,363,excluded
+B,,Nordic,364,excluded
+B,,Nordic,365,converging
+B,,Nordic,366,converging
+B,,Nordic,367,cycling
+B,,Nordic,368,cycling
+B,,Nordic,369,converging
+B,,Nordic,370,converging
+B,,Nordic,371,converging
+B,,Nordic,372,excluded
+B,,Nordic,373,converging
+B,,Nordic,374,converging
+B,,Nordic,375,converging
+B,,Nordic,376,converging
+B,,Nordic,377,converging
+B,,Nordic,378,converging
+B,,Nordic,379,cycling
+B,,Nordic,380,cycling
+B,,Nordic,381,excluded
+B,,Nordic,382,converging
+B,,Nordic,383,converging
+B,,Nordic,384,cycling
+B,,Nordic,385,converging
+B,,Nordic,386,cycling
+B,,Nordic,387,converging
+B,,Nordic,388,cycling
+B,,Nordic,389,converging
+B,,Nordic,390,converging
+B,,Nordic,391,converging
+B,,Nordic,392,excluded
+B,,Nordic,393,cycling
+B,,Nordic,394,converging
+B,,Nordic,395,converging
+B,,Nordic,396,converging
+B,,Nordic,397,converging
+B,,Nordic,398,cycling
+B,,Nordic,399,converging
+B,,Nordic,400,excluded
+B,,Nordic,401,converging
+B,,Nordic,402,converging
+B,,Nordic,403,converging
+B,,Nordic,404,excluded
+B,,Nordic,405,cycling
+B,,Nordic,406,cycling
+B,,Nordic,407,converging
+B,,Nordic,408,cycling
+B,,Nordic,409,converging
+B,,Nordic,410,converging
+B,,Nordic,411,cycling
+B,,Nordic,412,converging
+B,,Nordic,413,converging
+B,,Nordic,414,converging
+B,,Nordic,415,converging
+B,,Nordic,416,cycling
+B,,Nordic,417,converging
+B,,Nordic,418,converging
+B,,Nordic,419,converging
+B,,Nordic,420,converging
+B,,Nordic,421,converging
+B,,Nordic,422,converging
+B,,Nordic,423,converging
+B,,Nordic,424,converging
+B,,Nordic,425,converging
+B,,Nordic,426,converging
+B,,Nordic,427,converging
+B,,Nordic,428,converging
+B,,Nordic,429,converging
+B,,Nordic,430,cycling
+B,,Nordic,431,cycling
+B,,Nordic,432,converging
+B,,Nordic,433,excluded
+B,,Nordic,434,converging
+B,,Nordic,435,converging
+B,,Nordic,436,converging
+B,,Nordic,437,converging
+B,,Nordic,438,excluded
+B,,Nordic,439,converging
+B,,Nordic,440,converging
+B,,Nordic,441,excluded
+B,,Nordic,442,excluded
+B,,Nordic,443,converging
+B,,Nordic,444,excluded
+B,,Nordic,445,converging
+B,,Nordic,446,converging
+B,,Nordic,447,converging
+B,,Nordic,448,excluded
+B,,Nordic,449,converging
+B,,Nordic,450,cycling
+B,,Nordic,451,converging
+B,,Nordic,452,converging
+B,,Nordic,453,converging
+B,,Nordic,454,cycling
+B,,Nordic,455,converging
+B,,Nordic,456,converging
+B,,Nordic,457,converging
+B,,Nordic,458,converging
+B,,Nordic,459,cycling
+B,,Nordic,460,converging
+B,,Nordic,461,converging
+B,,Nordic,462,excluded
+B,,Nordic,463,converging
+B,,Nordic,464,cycling
+B,,Nordic,465,excluded
+B,,Nordic,466,cycling
+B,,Nordic,467,converging
+B,,Nordic,468,excluded
+B,,Nordic,469,converging
+B,,Nordic,470,converging
+B,,Nordic,471,converging
+B,,Nordic,472,converging
+B,,Nordic,473,cycling
+B,,Nordic,474,converging
+B,,Nordic,475,converging
+B,,Nordic,476,converging
+B,,Nordic,477,converging
+B,,Nordic,478,converging
+B,,Nordic,479,excluded
+B,,Nordic,480,converging
+B,,Nordic,481,converging
+B,,Nordic,482,converging
+B,,Nordic,483,converging
+B,,Nordic,484,converging
+B,,Nordic,485,cycling
+B,,Nordic,486,converging
+B,,Nordic,487,converging
+B,,Nordic,488,excluded
+B,,Nordic,489,converging
+B,,Nordic,490,converging
+B,,Nordic,491,converging
+B,,Nordic,492,converging
+B,,Nordic,493,converging
+B,,Nordic,494,cycling
+B,,Nordic,495,converging
+B,,Nordic,496,converging
+B,,Nordic,497,cycling
+B,,Nordic,498,converging
+B,,Nordic,499,converging
+B,,Nordic without switched shunts,0,converging
+B,,Nordic without switched shunts,1,converging
+B,,Nordic without switched shunts,2,converging
+B,,Nordic without switched shunts,3,converging
+B,,Nordic without switched shunts,4,converging
+B,,Nordic without switched shunts,5,converging
+B,,Nordic without switched shunts,6,converging
+B,,Nordic without switched shunts,7,converging
+B,,Nordic without switched shunts,8,cycling
+B,,Nordic without switched shunts,9,converging
+B,,Nordic without switched shunts,10,excluded
+B,,Nordic without switched shunts,11,converging
+B,,Nordic without switched shunts,12,excluded
+B,,Nordic without switched shunts,13,converging
+B,,Nordic without switched shunts,14,converging
+B,,Nordic without switched shunts,15,excluded
+B,,Nordic without switched shunts,16,converging
+B,,Nordic without switched shunts,17,converging
+B,,Nordic without switched shunts,18,excluded
+B,,Nordic without switched shunts,19,converging
+B,,Nordic without switched shunts,20,cycling
+B,,Nordic without switched shunts,21,converging
+B,,Nordic without switched shunts,22,excluded
+B,,Nordic without switched shunts,23,converging
+B,,Nordic without switched shunts,24,converging
+B,,Nordic without switched shunts,25,converging
+B,,Nordic without switched shunts,26,excluded
+B,,Nordic without switched shunts,27,cycling
+B,,Nordic without switched shunts,28,converging
+B,,Nordic without switched shunts,29,converging
+B,,Nordic without switched shunts,30,converging
+B,,Nordic without switched shunts,31,excluded
+B,,Nordic without switched shunts,32,excluded
+B,,Nordic without switched shunts,33,excluded
+B,,Nordic without switched shunts,34,converging
+B,,Nordic without switched shunts,35,converging
+B,,Nordic without switched shunts,36,converging
+B,,Nordic without switched shunts,37,excluded
+B,,Nordic without switched shunts,38,converging
+B,,Nordic without switched shunts,39,converging
+B,,Nordic without switched shunts,40,excluded
+B,,Nordic without switched shunts,41,converging
+B,,Nordic without switched shunts,42,converging
+B,,Nordic without switched shunts,43,excluded
+B,,Nordic without switched shunts,44,excluded
+B,,Nordic without switched shunts,45,converging
+B,,Nordic without switched shunts,46,converging
+B,,Nordic without switched shunts,47,converging
+B,,Nordic without switched shunts,48,converging
+B,,Nordic without switched shunts,49,converging
+B,,Nordic without switched shunts,50,converging
+B,,Nordic without switched shunts,51,converging
+B,,Nordic without switched shunts,52,cycling
+B,,Nordic without switched shunts,53,converging
+B,,Nordic without switched shunts,54,converging
+B,,Nordic without switched shunts,55,converging
+B,,Nordic without switched shunts,56,converging
+B,,Nordic without switched shunts,57,converging
+B,,Nordic without switched shunts,58,cycling
+B,,Nordic without switched shunts,59,converging
+B,,Nordic without switched shunts,60,excluded
+B,,Nordic without switched shunts,61,converging
+B,,Nordic without switched shunts,62,converging
+B,,Nordic without switched shunts,63,excluded
+B,,Nordic without switched shunts,64,converging
+B,,Nordic without switched shunts,65,cycling
+B,,Nordic without switched shunts,66,excluded
+B,,Nordic without switched shunts,67,converging
+B,,Nordic without switched shunts,68,converging
+B,,Nordic without switched shunts,69,converging
+B,,Nordic without switched shunts,70,excluded
+B,,Nordic without switched shunts,71,converging
+B,,Nordic without switched shunts,72,excluded
+B,,Nordic without switched shunts,73,converging
+B,,Nordic without switched shunts,74,converging
+B,,Nordic without switched shunts,75,converging
+B,,Nordic without switched shunts,76,converging
+B,,Nordic without switched shunts,77,converging
+B,,Nordic without switched shunts,78,converging
+B,,Nordic without switched shunts,79,excluded
+B,,Nordic without switched shunts,80,converging
+B,,Nordic without switched shunts,81,converging
+B,,Nordic without switched shunts,82,converging
+B,,Nordic without switched shunts,83,converging
+B,,Nordic without switched shunts,84,cycling
+B,,Nordic without switched shunts,85,cycling
+B,,Nordic without switched shunts,86,converging
+B,,Nordic without switched shunts,87,converging
+B,,Nordic without switched shunts,88,excluded
+B,,Nordic without switched shunts,89,converging
+B,,Nordic without switched shunts,90,converging
+B,,Nordic without switched shunts,91,converging
+B,,Nordic without switched shunts,92,converging
+B,,Nordic without switched shunts,93,excluded
+B,,Nordic without switched shunts,94,excluded
+B,,Nordic without switched shunts,95,cycling
+B,,Nordic without switched shunts,96,converging
+B,,Nordic without switched shunts,97,converging
+B,,Nordic without switched shunts,98,cycling
+B,,Nordic without switched shunts,99,converging
+B,,combined,0,converging
+B,,combined,1,cycling
+B,,combined,2,cycling
+B,,combined,3,converging
+B,,combined,4,converging
+B,,combined,5,cycling
+B,,combined,6,cycling
+B,,combined,7,converging
+B,,combined,8,cycling
+B,,combined,9,excluded
+B,,combined,10,converging
+B,,combined,11,converging
+B,,combined,12,converging
+B,,combined,13,converging
+B,,combined,14,converging
+B,,combined,15,converging
+B,,combined,16,converging
+B,,combined,17,converging
+B,,combined,18,converging
+B,,combined,19,converging
+B,,combined,20,excluded
+B,,combined,21,converging
+B,,combined,22,converging
+B,,combined,23,converging
+B,,combined,24,converging
+B,,combined,25,cycling
+B,,combined,26,converging
+B,,combined,27,converging
+B,,combined,28,converging
+B,,combined,29,converging
+B,,combined,30,converging
+B,,combined,31,converging
+B,,combined,32,converging
+B,,combined,33,cycling
+B,,combined,34,cycling
+B,,combined,35,excluded
+B,,combined,36,converging
+B,,combined,37,cycling
+B,,combined,38,converging
+B,,combined,39,converging
+B,,combined,40,cycling
+B,,combined,41,cycling
+B,,combined,42,converging
+B,,combined,43,converging
+B,,combined,44,converging
+B,,combined,45,converging
+B,,combined,46,converging
+B,,combined,47,converging
+B,,combined,48,converging
+B,,combined,49,converging
+B,,combined,50,converging
+B,,combined,51,converging
+B,,combined,52,converging
+B,,combined,53,converging
+B,,combined,54,excluded
+B,,combined,55,converging
+B,,combined,56,converging
+B,,combined,57,cycling
+B,,combined,58,converging
+B,,combined,59,converging
+B,,combined,60,converging
+B,,combined,61,cycling
+B,,combined,62,converging
+B,,combined,63,converging
+B,,combined,64,converging
+B,,combined,65,cycling
+B,,combined,66,converging
+B,,combined,67,cycling
+B,,combined,68,excluded
+B,,combined,69,converging
+B,,combined,70,excluded
+B,,combined,71,converging
+B,,combined,72,converging
+B,,combined,73,cycling
+B,,combined,74,converging
+B,,combined,75,cycling
+B,,combined,76,converging
+B,,combined,77,converging
+B,,combined,78,converging
+B,,combined,79,converging
+B,,combined,80,converging
+B,,combined,81,cycling
+B,,combined,82,converging
+B,,combined,83,converging
+B,,combined,84,converging
+B,,combined,85,converging
+B,,combined,86,cycling
+B,,combined,87,converging
+B,,combined,88,converging
+B,,combined,89,converging
+B,,combined,90,converging
+B,,combined,91,converging
+B,,combined,92,converging
+B,,combined,93,cycling
+B,,combined,94,converging
+B,,combined,95,converging
+B,,combined,96,converging
+B,,combined,97,converging
+B,,combined,98,converging
+B,,combined,99,converging
+B,,combined,100,converging
+B,,combined,101,converging
+B,,combined,102,converging
+B,,combined,103,converging
+B,,combined,104,converging
+B,,combined,105,converging
+B,,combined,106,converging
+B,,combined,107,converging
+B,,combined,108,converging
+B,,combined,109,converging
+B,,combined,110,converging
+B,,combined,111,converging
+B,,combined,112,converging
+B,,combined,113,converging
+B,,combined,114,converging
+B,,combined,115,converging
+B,,combined,116,cycling
+B,,combined,117,converging
+B,,combined,118,converging
+B,,combined,119,cycling
+B,,combined,120,cycling
+B,,combined,121,converging
+B,,combined,122,cycling
+B,,combined,123,converging
+B,,combined,124,converging
+B,,combined,125,cycling
+B,,combined,126,cycling
+B,,combined,127,converging
+B,,combined,128,converging
+B,,combined,129,converging
+B,,combined,130,converging
+B,,combined,131,converging
+B,,combined,132,converging
+B,,combined,133,cycling
+B,,combined,134,converging
+B,,combined,135,converging
+B,,combined,136,converging
+B,,combined,137,converging
+B,,combined,138,converging
+B,,combined,139,converging
+B,,combined,140,converging
+B,,combined,141,converging
+B,,combined,142,converging
+B,,combined,143,cycling
+B,,combined,144,converging
+B,,combined,145,converging
+B,,combined,146,excluded
+B,,combined,147,cycling
+B,,combined,148,cycling
+B,,combined,149,cycling
+B,,combined,150,cycling
+B,,combined,151,converging
+B,,combined,152,converging
+B,,combined,153,converging
+B,,combined,154,converging
+B,,combined,155,converging
+B,,combined,156,converging
+B,,combined,157,converging
+B,,combined,158,converging
+B,,combined,159,converging
+B,,combined,160,cycling
+B,,combined,161,converging
+B,,combined,162,converging
+B,,combined,163,converging
+B,,combined,164,excluded
+B,,combined,165,converging
+B,,combined,166,converging
+B,,combined,167,converging
+B,,combined,168,cycling
+B,,combined,169,excluded
+B,,combined,170,excluded
+B,,combined,171,converging
+B,,combined,172,cycling
+B,,combined,173,converging
+B,,combined,174,cycling
+B,,combined,175,converging
+B,,combined,176,converging
+B,,combined,177,converging
+B,,combined,178,converging
+B,,combined,179,converging
+B,,combined,180,converging
+B,,combined,181,converging
+B,,combined,182,cycling
+B,,combined,183,excluded
+B,,combined,184,cycling
+B,,combined,185,converging
+B,,combined,186,converging
+B,,combined,187,converging
+B,,combined,188,converging
+B,,combined,189,converging
+B,,combined,190,excluded
+B,,combined,191,converging
+B,,combined,192,converging
+B,,combined,193,cycling
+B,,combined,194,converging
+B,,combined,195,converging
+B,,combined,196,cycling
+B,,combined,197,cycling
+B,,combined,198,converging
+B,,combined,199,cycling
+B,first draw,large,0,converging
+B,first draw,large,1,cycling
+B,first draw,large,10,converging
+B,first draw,large,11,converging
+B,first draw,large,12,converging
+B,first draw,large,13,converging
+B,first draw,large,14,converging
+B,first draw,large,15,converging
+B,first draw,large,16,cycling
+B,first draw,large,17,converging
+B,first draw,large,18,converging
+B,first draw,large,19,converging
+B,first draw,large,2,converging
+B,first draw,large,20,converging
+B,first draw,large,21,converging
+B,first draw,large,22,converging
+B,first draw,large,23,converging
+B,first draw,large,24,converging
+B,first draw,large,25,converging
+B,first draw,large,26,converging
+B,first draw,large,27,converging
+B,first draw,large,28,converging
+B,first draw,large,29,converging
+B,first draw,large,3,converging
+B,first draw,large,30,converging
+B,first draw,large,31,converging
+B,first draw,large,32,converging
+B,first draw,large,33,converging
+B,first draw,large,34,converging
+B,first draw,large,35,converging
+B,first draw,large,36,converging
+B,first draw,large,37,converging
+B,first draw,large,38,converging
+B,first draw,large,39,converging
+B,first draw,large,4,converging
+B,first draw,large,40,converging
+B,first draw,large,41,converging
+B,first draw,large,42,converging
+B,first draw,large,43,converging
+B,first draw,large,44,converging
+B,first draw,large,45,converging
+B,first draw,large,46,converging
+B,first draw,large,47,cycling
+B,first draw,large,48,converging
+B,first draw,large,49,converging
+B,first draw,large,5,converging
+B,first draw,large,50,converging
+B,first draw,large,51,converging
+B,first draw,large,52,cycling
+B,first draw,large,53,converging
+B,first draw,large,54,converging
+B,first draw,large,55,converging
+B,first draw,large,56,converging
+B,first draw,large,57,converging
+B,first draw,large,58,converging
+B,first draw,large,59,converging
+B,first draw,large,6,converging
+B,first draw,large,60,converging
+B,first draw,large,61,cycling
+B,first draw,large,62,converging
+B,first draw,large,63,converging
+B,first draw,large,64,cycling
+B,first draw,large,65,converging
+B,first draw,large,66,converging
+B,first draw,large,67,converging
+B,first draw,large,68,converging
+B,first draw,large,69,converging
+B,first draw,large,7,converging
+B,first draw,large,70,converging
+B,first draw,large,71,converging
+B,first draw,large,72,converging
+B,first draw,large,73,converging
+B,first draw,large,74,converging
+B,first draw,large,75,converging
+B,first draw,large,76,converging
+B,first draw,large,77,converging
+B,first draw,large,78,converging
+B,first draw,large,79,converging
+B,first draw,large,8,converging
+B,first draw,large,80,converging
+B,first draw,large,81,converging
+B,first draw,large,82,converging
+B,first draw,large,83,converging
+B,first draw,large,84,converging
+B,first draw,large,85,converging
+B,first draw,large,86,converging
+B,first draw,large,87,converging
+B,first draw,large,88,converging
+B,first draw,large,89,converging
+B,first draw,large,9,converging
+B,first draw,large,90,cycling
+B,first draw,large,91,converging
+B,first draw,large,92,converging
+B,first draw,large,93,converging
+B,first draw,large,94,converging
+B,first draw,large,95,converging
+B,first draw,large,96,converging
+B,first draw,large,97,converging
+B,first draw,large,98,converging
+B,first draw,large,99,converging
+B,second draw,large,0,converging
+B,second draw,large,1,converging
+B,second draw,large,10,converging
+B,second draw,large,100,converging
+B,second draw,large,101,converging
+B,second draw,large,102,converging
+B,second draw,large,103,converging
+B,second draw,large,104,converging
+B,second draw,large,105,converging
+B,second draw,large,106,converging
+B,second draw,large,107,converging
+B,second draw,large,108,converging
+B,second draw,large,109,converging
+B,second draw,large,11,cycling
+B,second draw,large,110,converging
+B,second draw,large,111,converging
+B,second draw,large,112,cycling
+B,second draw,large,113,converging
+B,second draw,large,114,converging
+B,second draw,large,115,converging
+B,second draw,large,116,converging
+B,second draw,large,117,converging
+B,second draw,large,118,converging
+B,second draw,large,119,converging
+B,second draw,large,12,converging
+B,second draw,large,120,converging
+B,second draw,large,121,converging
+B,second draw,large,122,converging
+B,second draw,large,123,converging
+B,second draw,large,124,converging
+B,second draw,large,125,cycling
+B,second draw,large,126,converging
+B,second draw,large,127,converging
+B,second draw,large,128,converging
+B,second draw,large,129,converging
+B,second draw,large,13,converging
+B,second draw,large,130,cycling
+B,second draw,large,131,converging
+B,second draw,large,132,converging
+B,second draw,large,133,converging
+B,second draw,large,134,converging
+B,second draw,large,135,converging
+B,second draw,large,136,converging
+B,second draw,large,137,converging
+B,second draw,large,138,converging
+B,second draw,large,139,cycling
+B,second draw,large,14,converging
+B,second draw,large,140,converging
+B,second draw,large,141,converging
+B,second draw,large,142,converging
+B,second draw,large,143,cycling
+B,second draw,large,144,converging
+B,second draw,large,145,converging
+B,second draw,large,146,converging
+B,second draw,large,147,converging
+B,second draw,large,148,converging
+B,second draw,large,149,converging
+B,second draw,large,15,converging
+B,second draw,large,150,converging
+B,second draw,large,151,converging
+B,second draw,large,152,converging
+B,second draw,large,153,converging
+B,second draw,large,154,converging
+B,second draw,large,155,converging
+B,second draw,large,156,converging
+B,second draw,large,157,converging
+B,second draw,large,158,converging
+B,second draw,large,159,cycling
+B,second draw,large,16,converging
+B,second draw,large,160,converging
+B,second draw,large,161,converging
+B,second draw,large,162,converging
+B,second draw,large,163,converging
+B,second draw,large,164,converging
+B,second draw,large,165,converging
+B,second draw,large,166,converging
+B,second draw,large,167,converging
+B,second draw,large,168,converging
+B,second draw,large,169,converging
+B,second draw,large,17,converging
+B,second draw,large,170,converging
+B,second draw,large,171,converging
+B,second draw,large,172,converging
+B,second draw,large,173,converging
+B,second draw,large,174,converging
+B,second draw,large,175,converging
+B,second draw,large,176,converging
+B,second draw,large,177,converging
+B,second draw,large,178,converging
+B,second draw,large,179,cycling
+B,second draw,large,18,converging
+B,second draw,large,180,converging
+B,second draw,large,181,converging
+B,second draw,large,182,converging
+B,second draw,large,183,converging
+B,second draw,large,184,converging
+B,second draw,large,185,converging
+B,second draw,large,186,converging
+B,second draw,large,187,converging
+B,second draw,large,188,converging
+B,second draw,large,189,converging
+B,second draw,large,19,converging
+B,second draw,large,190,converging
+B,second draw,large,191,converging
+B,second draw,large,192,converging
+B,second draw,large,193,converging
+B,second draw,large,194,converging
+B,second draw,large,195,converging
+B,second draw,large,196,cycling
+B,second draw,large,197,converging
+B,second draw,large,198,converging
+B,second draw,large,199,converging
+B,second draw,large,2,converging
+B,second draw,large,20,converging
+B,second draw,large,200,converging
+B,second draw,large,201,converging
+B,second draw,large,202,converging
+B,second draw,large,203,converging
+B,second draw,large,204,converging
+B,second draw,large,205,cycling
+B,second draw,large,206,converging
+B,second draw,large,207,converging
+B,second draw,large,208,converging
+B,second draw,large,209,converging
+B,second draw,large,21,converging
+B,second draw,large,210,converging
+B,second draw,large,211,cycling
+B,second draw,large,212,converging
+B,second draw,large,213,converging
+B,second draw,large,214,converging
+B,second draw,large,215,cycling
+B,second draw,large,216,converging
+B,second draw,large,217,cycling
+B,second draw,large,218,converging
+B,second draw,large,219,converging
+B,second draw,large,22,converging
+B,second draw,large,220,converging
+B,second draw,large,221,converging
+B,second draw,large,222,converging
+B,second draw,large,223,converging
+B,second draw,large,224,converging
+B,second draw,large,225,converging
+B,second draw,large,226,converging
+B,second draw,large,227,converging
+B,second draw,large,228,converging
+B,second draw,large,229,converging
+B,second draw,large,23,converging
+B,second draw,large,230,converging
+B,second draw,large,231,converging
+B,second draw,large,232,converging
+B,second draw,large,233,converging
+B,second draw,large,234,converging
+B,second draw,large,235,converging
+B,second draw,large,236,converging
+B,second draw,large,237,converging
+B,second draw,large,238,converging
+B,second draw,large,239,converging
+B,second draw,large,24,converging
+B,second draw,large,240,cycling
+B,second draw,large,241,converging
+B,second draw,large,242,converging
+B,second draw,large,243,converging
+B,second draw,large,244,converging
+B,second draw,large,245,converging
+B,second draw,large,246,cycling
+B,second draw,large,247,converging
+B,second draw,large,248,converging
+B,second draw,large,249,converging
+B,second draw,large,25,converging
+B,second draw,large,250,converging
+B,second draw,large,251,converging
+B,second draw,large,252,converging
+B,second draw,large,253,converging
+B,second draw,large,254,converging
+B,second draw,large,255,converging
+B,second draw,large,256,converging
+B,second draw,large,257,converging
+B,second draw,large,258,converging
+B,second draw,large,259,converging
+B,second draw,large,26,converging
+B,second draw,large,260,converging
+B,second draw,large,261,converging
+B,second draw,large,262,converging
+B,second draw,large,263,cycling
+B,second draw,large,264,converging
+B,second draw,large,265,converging
+B,second draw,large,266,converging
+B,second draw,large,267,converging
+B,second draw,large,268,converging
+B,second draw,large,269,converging
+B,second draw,large,27,converging
+B,second draw,large,270,converging
+B,second draw,large,271,converging
+B,second draw,large,272,converging
+B,second draw,large,273,converging
+B,second draw,large,274,converging
+B,second draw,large,275,converging
+B,second draw,large,276,converging
+B,second draw,large,277,converging
+B,second draw,large,278,converging
+B,second draw,large,279,cycling
+B,second draw,large,28,converging
+B,second draw,large,280,converging
+B,second draw,large,281,converging
+B,second draw,large,282,cycling
+B,second draw,large,283,converging
+B,second draw,large,284,converging
+B,second draw,large,285,converging
+B,second draw,large,286,converging
+B,second draw,large,287,converging
+B,second draw,large,288,converging
+B,second draw,large,289,converging
+B,second draw,large,29,converging
+B,second draw,large,290,converging
+B,second draw,large,291,converging
+B,second draw,large,292,converging
+B,second draw,large,293,converging
+B,second draw,large,294,converging
+B,second draw,large,295,cycling
+B,second draw,large,296,converging
+B,second draw,large,297,cycling
+B,second draw,large,298,converging
+B,second draw,large,299,converging
+B,second draw,large,3,converging
+B,second draw,large,30,cycling
+B,second draw,large,300,converging
+B,second draw,large,301,converging
+B,second draw,large,302,converging
+B,second draw,large,303,converging
+B,second draw,large,304,converging
+B,second draw,large,305,converging
+B,second draw,large,306,converging
+B,second draw,large,307,converging
+B,second draw,large,308,cycling
+B,second draw,large,309,converging
+B,second draw,large,31,converging
+B,second draw,large,310,converging
+B,second draw,large,311,converging
+B,second draw,large,312,converging
+B,second draw,large,313,converging
+B,second draw,large,314,converging
+B,second draw,large,315,converging
+B,second draw,large,316,converging
+B,second draw,large,317,converging
+B,second draw,large,318,converging
+B,second draw,large,319,converging
+B,second draw,large,32,converging
+B,second draw,large,320,converging
+B,second draw,large,321,converging
+B,second draw,large,322,converging
+B,second draw,large,323,converging
+B,second draw,large,324,converging
+B,second draw,large,325,converging
+B,second draw,large,326,converging
+B,second draw,large,327,converging
+B,second draw,large,328,converging
+B,second draw,large,329,converging
+B,second draw,large,33,converging
+B,second draw,large,330,converging
+B,second draw,large,331,converging
+B,second draw,large,332,converging
+B,second draw,large,333,converging
+B,second draw,large,334,converging
+B,second draw,large,335,converging
+B,second draw,large,336,converging
+B,second draw,large,337,converging
+B,second draw,large,338,converging
+B,second draw,large,339,converging
+B,second draw,large,34,converging
+B,second draw,large,340,converging
+B,second draw,large,341,converging
+B,second draw,large,342,cycling
+B,second draw,large,343,converging
+B,second draw,large,344,cycling
+B,second draw,large,345,converging
+B,second draw,large,346,converging
+B,second draw,large,347,converging
+B,second draw,large,348,converging
+B,second draw,large,349,converging
+B,second draw,large,35,cycling
+B,second draw,large,350,converging
+B,second draw,large,351,cycling
+B,second draw,large,352,converging
+B,second draw,large,353,converging
+B,second draw,large,354,cycling
+B,second draw,large,355,converging
+B,second draw,large,356,converging
+B,second draw,large,357,converging
+B,second draw,large,358,cycling
+B,second draw,large,359,converging
+B,second draw,large,36,cycling
+B,second draw,large,360,converging
+B,second draw,large,361,converging
+B,second draw,large,362,converging
+B,second draw,large,363,converging
+B,second draw,large,364,converging
+B,second draw,large,365,converging
+B,second draw,large,366,converging
+B,second draw,large,367,converging
+B,second draw,large,368,converging
+B,second draw,large,369,converging
+B,second draw,large,37,converging
+B,second draw,large,370,converging
+B,second draw,large,371,converging
+B,second draw,large,372,converging
+B,second draw,large,373,converging
+B,second draw,large,374,converging
+B,second draw,large,375,converging
+B,second draw,large,376,converging
+B,second draw,large,377,converging
+B,second draw,large,378,converging
+B,second draw,large,379,converging
+B,second draw,large,38,converging
+B,second draw,large,380,converging
+B,second draw,large,381,converging
+B,second draw,large,382,converging
+B,second draw,large,383,converging
+B,second draw,large,384,converging
+B,second draw,large,385,converging
+B,second draw,large,386,converging
+B,second draw,large,387,converging
+B,second draw,large,388,converging
+B,second draw,large,389,converging
+B,second draw,large,39,converging
+B,second draw,large,390,converging
+B,second draw,large,391,converging
+B,second draw,large,392,converging
+B,second draw,large,393,converging
+B,second draw,large,394,converging
+B,second draw,large,395,converging
+B,second draw,large,396,converging
+B,second draw,large,397,converging
+B,second draw,large,398,converging
+B,second draw,large,399,cycling
+B,second draw,large,4,converging
+B,second draw,large,40,converging
+B,second draw,large,41,cycling
+B,second draw,large,42,converging
+B,second draw,large,43,converging
+B,second draw,large,44,converging
+B,second draw,large,45,converging
+B,second draw,large,46,cycling
+B,second draw,large,47,converging
+B,second draw,large,48,converging
+B,second draw,large,49,converging
+B,second draw,large,5,converging
+B,second draw,large,50,converging
+B,second draw,large,51,cycling
+B,second draw,large,52,converging
+B,second draw,large,53,cycling
+B,second draw,large,54,converging
+B,second draw,large,55,converging
+B,second draw,large,56,converging
+B,second draw,large,57,converging
+B,second draw,large,58,converging
+B,second draw,large,59,converging
+B,second draw,large,6,converging
+B,second draw,large,60,cycling
+B,second draw,large,61,converging
+B,second draw,large,62,converging
+B,second draw,large,63,converging
+B,second draw,large,64,converging
+B,second draw,large,65,converging
+B,second draw,large,66,converging
+B,second draw,large,67,converging
+B,second draw,large,68,converging
+B,second draw,large,69,converging
+B,second draw,large,7,converging
+B,second draw,large,70,converging
+B,second draw,large,71,cycling
+B,second draw,large,72,converging
+B,second draw,large,73,converging
+B,second draw,large,74,converging
+B,second draw,large,75,converging
+B,second draw,large,76,converging
+B,second draw,large,77,converging
+B,second draw,large,78,converging
+B,second draw,large,79,converging
+B,second draw,large,8,cycling
+B,second draw,large,80,converging
+B,second draw,large,81,converging
+B,second draw,large,82,cycling
+B,second draw,large,83,converging
+B,second draw,large,84,cycling
+B,second draw,large,85,converging
+B,second draw,large,86,converging
+B,second draw,large,87,converging
+B,second draw,large,88,converging
+B,second draw,large,89,converging
+B,second draw,large,9,converging
+B,second draw,large,90,converging
+B,second draw,large,91,converging
+B,second draw,large,92,converging
+B,second draw,large,93,converging
+B,second draw,large,94,cycling
+B,second draw,large,95,converging
+B,second draw,large,96,converging
+B,second draw,large,97,cycling
+B,second draw,large,98,converging
+B,second draw,large,99,converging
+C,,Nordic,0,converging
+C,,Nordic,1,converging
+C,,Nordic,10,cycling
+C,,Nordic,100,converging
+C,,Nordic,101,cycling
+C,,Nordic,102,cycling
+C,,Nordic,103,converging
+C,,Nordic,104,converging
+C,,Nordic,105,converging
+C,,Nordic,106,cycling
+C,,Nordic,107,converging
+C,,Nordic,108,converging
+C,,Nordic,109,converging
+C,,Nordic,11,converging
+C,,Nordic,110,converging
+C,,Nordic,111,cycling
+C,,Nordic,112,converging
+C,,Nordic,113,cycling
+C,,Nordic,114,converging
+C,,Nordic,115,converging
+C,,Nordic,116,converging
+C,,Nordic,117,converging
+C,,Nordic,118,cycling
+C,,Nordic,119,converging
+C,,Nordic,12,cycling
+C,,Nordic,120,cycling
+C,,Nordic,121,cycling
+C,,Nordic,122,converging
+C,,Nordic,123,converging
+C,,Nordic,124,cycling
+C,,Nordic,125,converging
+C,,Nordic,126,converging
+C,,Nordic,127,cycling
+C,,Nordic,128,converging
+C,,Nordic,129,converging
+C,,Nordic,13,converging
+C,,Nordic,130,converging
+C,,Nordic,131,cycling
+C,,Nordic,132,converging
+C,,Nordic,133,converging
+C,,Nordic,134,converging
+C,,Nordic,135,converging
+C,,Nordic,136,cycling
+C,,Nordic,137,cycling
+C,,Nordic,138,converging
+C,,Nordic,139,converging
+C,,Nordic,14,cycling
+C,,Nordic,140,cycling
+C,,Nordic,141,cycling
+C,,Nordic,142,cycling
+C,,Nordic,143,cycling
+C,,Nordic,144,converging
+C,,Nordic,145,cycling
+C,,Nordic,146,converging
+C,,Nordic,147,converging
+C,,Nordic,148,converging
+C,,Nordic,149,converging
+C,,Nordic,15,cycling
+C,,Nordic,150,cycling
+C,,Nordic,151,cycling
+C,,Nordic,152,converging
+C,,Nordic,153,converging
+C,,Nordic,154,converging
+C,,Nordic,155,cycling
+C,,Nordic,156,converging
+C,,Nordic,157,cycling
+C,,Nordic,158,converging
+C,,Nordic,159,converging
+C,,Nordic,16,converging
+C,,Nordic,160,converging
+C,,Nordic,161,converging
+C,,Nordic,162,converging
+C,,Nordic,163,converging
+C,,Nordic,164,converging
+C,,Nordic,165,converging
+C,,Nordic,166,converging
+C,,Nordic,167,converging
+C,,Nordic,168,cycling
+C,,Nordic,169,converging
+C,,Nordic,17,converging
+C,,Nordic,170,cycling
+C,,Nordic,171,cycling
+C,,Nordic,172,converging
+C,,Nordic,173,cycling
+C,,Nordic,174,converging
+C,,Nordic,175,converging
+C,,Nordic,176,cycling
+C,,Nordic,177,cycling
+C,,Nordic,178,cycling
+C,,Nordic,179,converging
+C,,Nordic,18,converging
+C,,Nordic,180,converging
+C,,Nordic,181,converging
+C,,Nordic,182,cycling
+C,,Nordic,183,cycling
+C,,Nordic,184,converging
+C,,Nordic,185,converging
+C,,Nordic,186,cycling
+C,,Nordic,187,cycling
+C,,Nordic,188,converging
+C,,Nordic,189,cycling
+C,,Nordic,19,converging
+C,,Nordic,190,converging
+C,,Nordic,191,cycling
+C,,Nordic,192,converging
+C,,Nordic,193,cycling
+C,,Nordic,194,cycling
+C,,Nordic,195,converging
+C,,Nordic,196,converging
+C,,Nordic,197,converging
+C,,Nordic,198,cycling
+C,,Nordic,199,converging
+C,,Nordic,2,cycling
+C,,Nordic,20,cycling
+C,,Nordic,21,converging
+C,,Nordic,22,converging
+C,,Nordic,23,converging
+C,,Nordic,24,converging
+C,,Nordic,25,converging
+C,,Nordic,26,cycling
+C,,Nordic,27,cycling
+C,,Nordic,28,cycling
+C,,Nordic,29,cycling
+C,,Nordic,3,cycling
+C,,Nordic,30,converging
+C,,Nordic,31,converging
+C,,Nordic,32,cycling
+C,,Nordic,33,cycling
+C,,Nordic,34,converging
+C,,Nordic,35,cycling
+C,,Nordic,36,converging
+C,,Nordic,37,converging
+C,,Nordic,38,converging
+C,,Nordic,39,converging
+C,,Nordic,4,converging
+C,,Nordic,40,converging
+C,,Nordic,41,converging
+C,,Nordic,42,converging
+C,,Nordic,43,converging
+C,,Nordic,44,converging
+C,,Nordic,45,converging
+C,,Nordic,46,converging
+C,,Nordic,47,converging
+C,,Nordic,48,converging
+C,,Nordic,49,converging
+C,,Nordic,5,converging
+C,,Nordic,50,converging
+C,,Nordic,51,converging
+C,,Nordic,52,converging
+C,,Nordic,53,converging
+C,,Nordic,54,converging
+C,,Nordic,55,converging
+C,,Nordic,56,converging
+C,,Nordic,57,cycling
+C,,Nordic,58,cycling
+C,,Nordic,59,converging
+C,,Nordic,6,cycling
+C,,Nordic,60,converging
+C,,Nordic,61,converging
+C,,Nordic,62,cycling
+C,,Nordic,63,converging
+C,,Nordic,64,cycling
+C,,Nordic,65,converging
+C,,Nordic,66,converging
+C,,Nordic,67,cycling
+C,,Nordic,68,converging
+C,,Nordic,69,converging
+C,,Nordic,7,cycling
+C,,Nordic,70,converging
+C,,Nordic,71,converging
+C,,Nordic,72,converging
+C,,Nordic,73,converging
+C,,Nordic,74,converging
+C,,Nordic,75,cycling
+C,,Nordic,76,cycling
+C,,Nordic,77,converging
+C,,Nordic,78,converging
+C,,Nordic,79,converging
+C,,Nordic,8,converging
+C,,Nordic,80,converging
+C,,Nordic,81,converging
+C,,Nordic,82,converging
+C,,Nordic,83,cycling
+C,,Nordic,84,converging
+C,,Nordic,85,converging
+C,,Nordic,86,converging
+C,,Nordic,87,converging
+C,,Nordic,88,converging
+C,,Nordic,89,cycling
+C,,Nordic,9,converging
+C,,Nordic,90,converging
+C,,Nordic,91,cycling
+C,,Nordic,92,converging
+C,,Nordic,93,cycling
+C,,Nordic,94,converging
+C,,Nordic,95,converging
+C,,Nordic,96,cycling
+C,,Nordic,97,converging
+C,,Nordic,98,converging
+C,,Nordic,99,converging
+E,,Nordic,0,converging
+E,,Nordic,1,excluded
+E,,Nordic,2,converging
+E,,Nordic,3,converging
+E,,Nordic,4,converging
+E,,Nordic,5,converging
+E,,Nordic,6,cycling
+E,,Nordic,7,converging
+E,,Nordic,8,excluded
+E,,Nordic,9,converging
+E,,Nordic,10,cycling
+E,,Nordic,11,converging
+E,,Nordic,12,converging
+E,,Nordic,13,cycling
+E,,Nordic,14,converging
+E,,Nordic,15,converging
+E,,Nordic,16,cycling
+E,,Nordic,17,converging
+E,,Nordic,18,cycling
+E,,Nordic,19,converging
+E,,Nordic,20,cycling
+E,,Nordic,21,converging
+E,,Nordic,22,converging
+E,,Nordic,23,excluded
+E,,Nordic,24,converging
+E,,Nordic,25,converging
+E,,Nordic,26,converging
+E,,Nordic,27,converging
+E,,Nordic,28,converging
+E,,Nordic,29,cycling
+E,,Nordic,30,converging
+E,,Nordic,31,converging
+E,,Nordic,32,converging
+E,,Nordic,33,cycling
+E,,Nordic,34,converging
+E,,Nordic,35,converging
+E,,Nordic,36,converging
+E,,Nordic,37,cycling
+E,,Nordic,38,converging
+E,,Nordic,39,converging
+E,,Nordic,40,converging
+E,,Nordic,41,cycling
+E,,Nordic,42,converging
+E,,Nordic,43,converging
+E,,Nordic,44,excluded
+E,,Nordic,45,converging
+E,,Nordic,46,cycling
+E,,Nordic,47,excluded
+E,,Nordic,48,cycling
+E,,Nordic,49,converging
+E,,Nordic,50,converging
+E,,Nordic,51,converging
+E,,Nordic,52,converging
+E,,Nordic,53,excluded
+E,,Nordic,54,converging
+E,,Nordic,55,converging
+E,,Nordic,56,cycling
+E,,Nordic,57,converging
+E,,Nordic,58,converging
+E,,Nordic,59,cycling
+E,,Nordic,60,converging
+E,,Nordic,61,converging
+E,,Nordic,62,converging
+E,,Nordic,63,converging
+E,,Nordic,64,converging
+E,,Nordic,65,converging
+E,,Nordic,66,converging
+E,,Nordic,67,cycling
+E,,Nordic,68,cycling
+E,,Nordic,69,converging
+E,,Nordic,70,converging
+E,,Nordic,71,excluded
+E,,Nordic,72,converging
+E,,Nordic,73,converging
+E,,Nordic,74,cycling
+E,,Nordic,75,converging
+E,,Nordic,76,converging
+E,,Nordic,77,cycling
+E,,Nordic,78,cycling
+E,,Nordic,79,cycling
+E,,Nordic,80,cycling
+E,,Nordic,81,converging
+E,,Nordic,82,converging
+E,,Nordic,83,cycling
+E,,Nordic,84,converging
+E,,Nordic,85,converging
+E,,Nordic,86,cycling
+E,,Nordic,87,converging
+E,,Nordic,88,converging
+E,,Nordic,89,converging
+E,,Nordic,90,converging
+E,,Nordic,91,converging
+E,,Nordic,92,excluded
+E,,Nordic,93,converging
+E,,Nordic,94,converging
+E,,Nordic,95,cycling
+E,,Nordic,96,cycling
+E,,Nordic,97,converging
+E,,Nordic,98,converging
+E,,Nordic,99,converging
+E,,Nordic,100,converging
+E,,Nordic,101,cycling
+E,,Nordic,102,converging
+E,,Nordic,103,converging
+E,,Nordic,104,excluded
+E,,Nordic,105,converging
+E,,Nordic,106,converging
+E,,Nordic,107,converging
+E,,Nordic,108,converging
+E,,Nordic,109,cycling
+E,,Nordic,110,cycling
+E,,Nordic,111,converging
+E,,Nordic,112,converging
+E,,Nordic,113,converging
+E,,Nordic,114,excluded
+E,,Nordic,115,converging
+E,,Nordic,116,cycling
+E,,Nordic,117,excluded
+E,,Nordic,118,converging
+E,,Nordic,119,converging
+E,,Nordic,120,converging
+E,,Nordic,121,converging
+E,,Nordic,122,cycling
+E,,Nordic,123,converging
+E,,Nordic,124,converging
+E,,Nordic,125,excluded
+E,,Nordic,126,converging
+E,,Nordic,127,converging
+E,,Nordic,128,converging
+E,,Nordic,129,excluded
+E,,Nordic,130,converging
+E,,Nordic,131,converging
+E,,Nordic,132,cycling
+E,,Nordic,133,converging
+E,,Nordic,134,converging
+E,,Nordic,135,cycling
+E,,Nordic,136,cycling
+E,,Nordic,137,cycling
+E,,Nordic,138,converging
+E,,Nordic,139,converging
+E,,Nordic,140,cycling
+E,,Nordic,141,converging
+E,,Nordic,142,cycling
+E,,Nordic,143,converging
+E,,Nordic,144,converging
+E,,Nordic,145,converging
+E,,Nordic,146,converging
+E,,Nordic,147,converging
+E,,Nordic,148,converging
+E,,Nordic,149,converging
+E,,Nordic,150,converging
+E,,Nordic,151,converging
+E,,Nordic,152,converging
+E,,Nordic,153,converging
+E,,Nordic,154,converging
+E,,Nordic,155,cycling
+E,,Nordic,156,converging
+E,,Nordic,157,converging
+E,,Nordic,158,converging
+E,,Nordic,159,converging
+E,,Nordic,160,cycling
+E,,Nordic,161,converging
+E,,Nordic,162,converging
+E,,Nordic,163,converging
+E,,Nordic,164,cycling
+E,,Nordic,165,cycling
+E,,Nordic,166,converging
+E,,Nordic,167,converging
+E,,Nordic,168,converging
+E,,Nordic,169,converging
+E,,Nordic,170,cycling
+E,,Nordic,171,converging
+E,,Nordic,172,converging
+E,,Nordic,173,converging
+E,,Nordic,174,converging
+E,,Nordic,175,converging
+E,,Nordic,176,converging
+E,,Nordic,177,converging
+E,,Nordic,178,converging
+E,,Nordic,179,converging
+E,,Nordic,180,converging
+E,,Nordic,181,excluded
+E,,Nordic,182,converging
+E,,Nordic,183,cycling
+E,,Nordic,184,cycling
+E,,Nordic,185,converging
+E,,Nordic,186,cycling
+E,,Nordic,187,converging
+E,,Nordic,188,converging
+E,,Nordic,189,converging
+E,,Nordic,190,cycling
+E,,Nordic,191,converging
+E,,Nordic,192,cycling
+E,,Nordic,193,excluded
+E,,Nordic,194,converging
+E,,Nordic,195,converging
+E,,Nordic,196,converging
+E,,Nordic,197,converging
+E,,Nordic,198,converging
+E,,Nordic,199,converging
+E,,Nordic,200,converging
+E,,Nordic,201,converging
+E,,Nordic,202,converging
+E,,Nordic,203,converging
+E,,Nordic,204,converging
+E,,Nordic,205,converging
+E,,Nordic,206,cycling
+E,,Nordic,207,cycling
+E,,Nordic,208,converging
+E,,Nordic,209,converging
+E,,Nordic,210,converging
+E,,Nordic,211,converging
+E,,Nordic,212,converging
+E,,Nordic,213,converging
+E,,Nordic,214,cycling
+E,,Nordic,215,converging
+E,,Nordic,216,converging
+E,,Nordic,217,converging
+E,,Nordic,218,converging
+E,,Nordic,219,converging
+E,,Nordic,220,converging
+E,,Nordic,221,cycling
+E,,Nordic,222,converging
+E,,Nordic,223,converging
+E,,Nordic,224,excluded
+E,,Nordic,225,converging
+E,,Nordic,226,converging
+E,,Nordic,227,converging
+E,,Nordic,228,converging
+E,,Nordic,229,cycling
+E,,Nordic,230,converging
+E,,Nordic,231,converging
+E,,Nordic,232,converging
+E,,Nordic,233,excluded
+E,,Nordic,234,converging
+E,,Nordic,235,cycling
+E,,Nordic,236,converging
+E,,Nordic,237,cycling
+E,,Nordic,238,converging
+E,,Nordic,239,converging
+E,,Nordic,240,converging
+E,,Nordic,241,converging
+E,,Nordic,242,converging
+E,,Nordic,243,converging
+E,,Nordic,244,cycling
+E,,Nordic,245,converging
+E,,Nordic,246,converging
+E,,Nordic,247,converging
+E,,Nordic,248,converging
+E,,Nordic,249,converging
+E,,Nordic,250,converging
+E,,Nordic,251,cycling
+E,,Nordic,252,cycling
+E,,Nordic,253,converging
+E,,Nordic,254,cycling
+E,,Nordic,255,excluded
+E,,Nordic,256,converging
+E,,Nordic,257,converging
+E,,Nordic,258,converging
+E,,Nordic,259,cycling
+E,,Nordic,260,cycling
+E,,Nordic,261,converging
+E,,Nordic,262,cycling
+E,,Nordic,263,converging
+E,,Nordic,264,converging
+E,,Nordic,265,converging
+E,,Nordic,266,excluded
+E,,Nordic,267,cycling
+E,,Nordic,268,excluded
+E,,Nordic,269,converging
+E,,Nordic,270,excluded
+E,,Nordic,271,converging
+E,,Nordic,272,converging
+E,,Nordic,273,converging
+E,,Nordic,274,excluded
+E,,Nordic,275,converging
+E,,Nordic,276,excluded
+E,,Nordic,277,converging
+E,,Nordic,278,converging
+E,,Nordic,279,excluded
+E,,Nordic,280,converging
+E,,Nordic,281,converging
+E,,Nordic,282,converging
+E,,Nordic,283,converging
+E,,Nordic,284,excluded
+E,,Nordic,285,converging
+E,,Nordic,286,converging
+E,,Nordic,287,excluded
+E,,Nordic,288,converging
+E,,Nordic,289,cycling
+E,,Nordic,290,converging
+E,,Nordic,291,converging
+E,,Nordic,292,converging
+E,,Nordic,293,cycling
+E,,Nordic,294,converging
+E,,Nordic,295,cycling
+E,,Nordic,296,converging
+E,,Nordic,297,converging
+E,,Nordic,298,converging
+E,,Nordic,299,converging
+E,,Nordic,300,converging
+E,,Nordic,301,converging
+E,,Nordic,302,converging
+E,,Nordic,303,converging
+E,,Nordic,304,excluded
+E,,Nordic,305,converging
+E,,Nordic,306,cycling
+E,,Nordic,307,converging
+E,,Nordic,308,converging
+E,,Nordic,309,excluded
+E,,Nordic,310,cycling
+E,,Nordic,311,converging
+E,,Nordic,312,converging
+E,,Nordic,313,cycling
+E,,Nordic,314,excluded
+E,,Nordic,315,cycling
+E,,Nordic,316,converging
+E,,Nordic,317,cycling
+E,,Nordic,318,converging
+E,,Nordic,319,converging
+E,,Nordic,320,converging
+E,,Nordic,321,converging
+E,,Nordic,322,excluded
+E,,Nordic,323,cycling
+E,,Nordic,324,converging
+E,,Nordic,325,cycling
+E,,Nordic,326,converging
+E,,Nordic,327,converging
+E,,Nordic,328,converging
+E,,Nordic,329,converging
+E,,Nordic,330,converging
+E,,Nordic,331,excluded
+E,,Nordic,332,converging
+E,,Nordic,333,converging
+E,,Nordic,334,converging
+E,,Nordic,335,excluded
+E,,Nordic,336,converging
+E,,Nordic,337,converging
+E,,Nordic,338,converging
+E,,Nordic,339,converging
+E,,Nordic,340,converging
+E,,Nordic,341,converging
+E,,Nordic,342,cycling
+E,,Nordic,343,converging
+E,,Nordic,344,excluded
+E,,Nordic,345,converging
+E,,Nordic,346,cycling
+E,,Nordic,347,converging
+E,,Nordic,348,converging
+E,,Nordic,349,converging
+E,,Nordic,350,converging
+E,,Nordic,351,converging
+E,,Nordic,352,cycling
+E,,Nordic,353,converging
+E,,Nordic,354,converging
+E,,Nordic,355,cycling
+E,,Nordic,356,excluded
+E,,Nordic,357,cycling
+E,,Nordic,358,converging
+E,,Nordic,359,converging
+E,,Nordic,360,converging
+E,,Nordic,361,converging
+E,,Nordic,362,converging
+E,,Nordic,363,converging
+E,,Nordic,364,converging
+E,,Nordic,365,converging
+E,,Nordic,366,converging
+E,,Nordic,367,converging
+E,,Nordic,368,converging
+E,,Nordic,369,converging
+E,,Nordic,370,converging
+E,,Nordic,371,converging
+E,,Nordic,372,converging
+E,,Nordic,373,excluded
+E,,Nordic,374,converging
+E,,Nordic,375,converging
+E,,Nordic,376,cycling
+E,,Nordic,377,cycling
+E,,Nordic,378,converging
+E,,Nordic,379,converging
+E,,Nordic,380,cycling
+E,,Nordic,381,converging
+E,,Nordic,382,converging
+E,,Nordic,383,converging
+E,,Nordic,384,converging
+E,,Nordic,385,cycling
+E,,Nordic,386,excluded
+E,,Nordic,387,converging
+E,,Nordic,388,cycling
+E,,Nordic,389,converging
+E,,Nordic,390,cycling
+E,,Nordic,391,converging
+E,,Nordic,392,converging
+E,,Nordic,393,converging
+E,,Nordic,394,converging
+E,,Nordic,395,converging
+E,,Nordic,396,converging
+E,,Nordic,397,cycling
+E,,Nordic,398,converging
+E,,Nordic,399,converging
+E,,Nordic,400,converging
+E,,Nordic,401,converging
+E,,Nordic,402,converging
+E,,Nordic,403,converging
+E,,Nordic,404,converging
+E,,Nordic,405,converging
+E,,Nordic,406,converging
+E,,Nordic,407,converging
+E,,Nordic,408,converging
+E,,Nordic,409,converging
+E,,Nordic,410,excluded
+E,,Nordic,411,converging
+E,,Nordic,412,cycling
+E,,Nordic,413,converging
+E,,Nordic,414,converging
+E,,Nordic,415,converging
+E,,Nordic,416,converging
+E,,Nordic,417,converging
+E,,Nordic,418,converging
+E,,Nordic,419,cycling
+E,,Nordic,420,converging
+E,,Nordic,421,converging
+E,,Nordic,422,converging
+E,,Nordic,423,converging
+E,,Nordic,424,converging
+E,,Nordic,425,converging
+E,,Nordic,426,converging
+E,,Nordic,427,excluded
+E,,Nordic,428,converging
+E,,Nordic,429,converging
+E,,Nordic,430,excluded
+E,,Nordic,431,excluded
+E,,Nordic,432,converging
+E,,Nordic,433,converging
+E,,Nordic,434,converging
+E,,Nordic,435,converging
+E,,Nordic,436,cycling
+E,,Nordic,437,converging
+E,,Nordic,438,converging
+E,,Nordic,439,converging
+E,,Nordic,440,converging
+E,,Nordic,441,converging
+E,,Nordic,442,converging
+E,,Nordic,443,converging
+E,,Nordic,444,converging
+E,,Nordic,445,converging
+E,,Nordic,446,converging
+E,,Nordic,447,converging
+E,,Nordic,448,cycling
+E,,Nordic,449,converging
+E,,Nordic,450,converging
+E,,Nordic,451,converging
+E,,Nordic,452,converging
+E,,Nordic,453,converging
+E,,Nordic,454,converging
+E,,Nordic,455,converging
+E,,Nordic,456,cycling
+E,,Nordic,457,cycling
+E,,Nordic,458,converging
+E,,Nordic,459,converging
+E,,Nordic,460,converging
+E,,Nordic,461,converging
+E,,Nordic,462,converging
+E,,Nordic,463,converging
+E,,Nordic,464,cycling
+E,,Nordic,465,cycling
+E,,Nordic,466,converging
+E,,Nordic,467,cycling
+E,,Nordic,468,cycling
+E,,Nordic,469,converging
+E,,Nordic,470,converging
+E,,Nordic,471,converging
+E,,Nordic,472,converging
+E,,Nordic,473,converging
+E,,Nordic,474,excluded
+E,,Nordic,475,converging
+E,,Nordic,476,cycling
+E,,Nordic,477,converging
+E,,Nordic,478,converging
+E,,Nordic,479,converging
+E,,Nordic,480,converging
+E,,Nordic,481,converging
+E,,Nordic,482,converging
+E,,Nordic,483,converging
+E,,Nordic,484,converging
+E,,Nordic,485,cycling
+E,,Nordic,486,converging
+E,,Nordic,487,cycling
+E,,Nordic,488,converging
+E,,Nordic,489,converging
+E,,Nordic,490,cycling
+E,,Nordic,491,converging
+E,,Nordic,492,excluded
+E,,Nordic,493,converging
+E,,Nordic,494,excluded
+E,,Nordic,495,converging
+E,,Nordic,496,converging
+E,,Nordic,497,converging
+E,,Nordic,498,converging
+E,,Nordic,499,cycling
+E,,Nordic without switched shunts,0,cycling
+E,,Nordic without switched shunts,1,cycling
+E,,Nordic without switched shunts,2,converging
+E,,Nordic without switched shunts,3,converging
+E,,Nordic without switched shunts,4,converging
+E,,Nordic without switched shunts,5,excluded
+E,,Nordic without switched shunts,6,excluded
+E,,Nordic without switched shunts,7,converging
+E,,Nordic without switched shunts,8,converging
+E,,Nordic without switched shunts,9,converging
+E,,Nordic without switched shunts,10,excluded
+E,,Nordic without switched shunts,11,converging
+E,,Nordic without switched shunts,12,excluded
+E,,Nordic without switched shunts,13,converging
+E,,Nordic without switched shunts,14,converging
+E,,Nordic without switched shunts,15,converging
+E,,Nordic without switched shunts,16,excluded
+E,,Nordic without switched shunts,17,converging
+E,,Nordic without switched shunts,18,converging
+E,,Nordic without switched shunts,19,excluded
+E,,Nordic without switched shunts,20,converging
+E,,Nordic without switched shunts,21,excluded
+E,,Nordic without switched shunts,22,converging
+E,,Nordic without switched shunts,23,excluded
+E,,Nordic without switched shunts,24,converging
+E,,Nordic without switched shunts,25,converging
+E,,Nordic without switched shunts,26,converging
+E,,Nordic without switched shunts,27,converging
+E,,Nordic without switched shunts,28,converging
+E,,Nordic without switched shunts,29,converging
+E,,Nordic without switched shunts,30,converging
+E,,Nordic without switched shunts,31,cycling
+E,,Nordic without switched shunts,32,converging
+E,,Nordic without switched shunts,33,converging
+E,,Nordic without switched shunts,34,excluded
+E,,Nordic without switched shunts,35,converging
+E,,Nordic without switched shunts,36,converging
+E,,Nordic without switched shunts,37,converging
+E,,Nordic without switched shunts,38,converging
+E,,Nordic without switched shunts,39,converging
+E,,Nordic without switched shunts,40,cycling
+E,,Nordic without switched shunts,41,converging
+E,,Nordic without switched shunts,42,excluded
+E,,Nordic without switched shunts,43,converging
+E,,Nordic without switched shunts,44,converging
+E,,Nordic without switched shunts,45,excluded
+E,,Nordic without switched shunts,46,converging
+E,,Nordic without switched shunts,47,excluded
+E,,Nordic without switched shunts,48,converging
+E,,Nordic without switched shunts,49,converging
+E,,Nordic without switched shunts,50,excluded
+E,,Nordic without switched shunts,51,converging
+E,,Nordic without switched shunts,52,converging
+E,,Nordic without switched shunts,53,excluded
+E,,Nordic without switched shunts,54,converging
+E,,Nordic without switched shunts,55,converging
+E,,Nordic without switched shunts,56,converging
+E,,Nordic without switched shunts,57,converging
+E,,Nordic without switched shunts,58,cycling
+E,,Nordic without switched shunts,59,converging
+E,,Nordic without switched shunts,60,converging
+E,,Nordic without switched shunts,61,converging
+E,,Nordic without switched shunts,62,converging
+E,,Nordic without switched shunts,63,converging
+E,,Nordic without switched shunts,64,converging
+E,,Nordic without switched shunts,65,converging
+E,,Nordic without switched shunts,66,converging
+E,,Nordic without switched shunts,67,converging
+E,,Nordic without switched shunts,68,converging
+E,,Nordic without switched shunts,69,excluded
+E,,Nordic without switched shunts,70,cycling
+E,,Nordic without switched shunts,71,excluded
+E,,Nordic without switched shunts,72,converging
+E,,Nordic without switched shunts,73,converging
+E,,Nordic without switched shunts,74,converging
+E,,Nordic without switched shunts,75,cycling
+E,,Nordic without switched shunts,76,converging
+E,,Nordic without switched shunts,77,converging
+E,,Nordic without switched shunts,78,converging
+E,,Nordic without switched shunts,79,converging
+E,,Nordic without switched shunts,80,excluded
+E,,Nordic without switched shunts,81,converging
+E,,Nordic without switched shunts,82,excluded
+E,,Nordic without switched shunts,83,converging
+E,,Nordic without switched shunts,84,converging
+E,,Nordic without switched shunts,85,excluded
+E,,Nordic without switched shunts,86,converging
+E,,Nordic without switched shunts,87,converging
+E,,Nordic without switched shunts,88,excluded
+E,,Nordic without switched shunts,89,converging
+E,,Nordic without switched shunts,90,cycling
+E,,Nordic without switched shunts,91,converging
+E,,Nordic without switched shunts,92,converging
+E,,Nordic without switched shunts,93,excluded
+E,,Nordic without switched shunts,94,converging
+E,,Nordic without switched shunts,95,converging
+E,,Nordic without switched shunts,96,excluded
+E,,Nordic without switched shunts,97,converging
+E,,Nordic without switched shunts,98,converging
+E,,Nordic without switched shunts,99,converging
+E,,combined,0,converging
+E,,combined,1,cycling
+E,,combined,2,converging
+E,,combined,3,converging
+E,,combined,4,converging
+E,,combined,5,converging
+E,,combined,6,converging
+E,,combined,7,converging
+E,,combined,8,cycling
+E,,combined,9,converging
+E,,combined,10,converging
+E,,combined,11,converging
+E,,combined,12,converging
+E,,combined,13,converging
+E,,combined,14,converging
+E,,combined,15,converging
+E,,combined,16,cycling
+E,,combined,17,cycling
+E,,combined,18,converging
+E,,combined,19,cycling
+E,,combined,20,converging
+E,,combined,21,cycling
+E,,combined,22,converging
+E,,combined,23,converging
+E,,combined,24,converging
+E,,combined,25,converging
+E,,combined,26,cycling
+E,,combined,27,converging
+E,,combined,28,excluded
+E,,combined,29,converging
+E,,combined,30,converging
+E,,combined,31,converging
+E,,combined,32,converging
+E,,combined,33,cycling
+E,,combined,34,cycling
+E,,combined,35,excluded
+E,,combined,36,converging
+E,,combined,37,converging
+E,,combined,38,converging
+E,,combined,39,cycling
+E,,combined,40,converging
+E,,combined,41,converging
+E,,combined,42,converging
+E,,combined,43,converging
+E,,combined,44,converging
+E,,combined,45,cycling
+E,,combined,46,converging
+E,,combined,47,converging
+E,,combined,48,cycling
+E,,combined,49,converging
+E,,combined,50,converging
+E,,combined,51,cycling
+E,,combined,52,cycling
+E,,combined,53,converging
+E,,combined,54,converging
+E,,combined,55,cycling
+E,,combined,56,converging
+E,,combined,57,converging
+E,,combined,58,converging
+E,,combined,59,cycling
+E,,combined,60,converging
+E,,combined,61,converging
+E,,combined,62,converging
+E,,combined,63,cycling
+E,,combined,64,converging
+E,,combined,65,cycling
+E,,combined,66,converging
+E,,combined,67,converging
+E,,combined,68,cycling
+E,,combined,69,cycling
+E,,combined,70,converging
+E,,combined,71,converging
+E,,combined,72,converging
+E,,combined,73,converging
+E,,combined,74,excluded
+E,,combined,75,cycling
+E,,combined,76,converging
+E,,combined,77,converging
+E,,combined,78,converging
+E,,combined,79,converging
+E,,combined,80,excluded
+E,,combined,81,converging
+E,,combined,82,converging
+E,,combined,83,cycling
+E,,combined,84,converging
+E,,combined,85,converging
+E,,combined,86,converging
+E,,combined,87,converging
+E,,combined,88,converging
+E,,combined,89,converging
+E,,combined,90,converging
+E,,combined,91,converging
+E,,combined,92,converging
+E,,combined,93,converging
+E,,combined,94,converging
+E,,combined,95,converging
+E,,combined,96,converging
+E,,combined,97,converging
+E,,combined,98,converging
+E,,combined,99,excluded
+E,,combined,100,cycling
+E,,combined,101,converging
+E,,combined,102,converging
+E,,combined,103,converging
+E,,combined,104,converging
+E,,combined,105,cycling
+E,,combined,106,excluded
+E,,combined,107,converging
+E,,combined,108,cycling
+E,,combined,109,cycling
+E,,combined,110,excluded
+E,,combined,111,cycling
+E,,combined,112,converging
+E,,combined,113,converging
+E,,combined,114,converging
+E,,combined,115,converging
+E,,combined,116,cycling
+E,,combined,117,converging
+E,,combined,118,cycling
+E,,combined,119,converging
+E,,combined,120,cycling
+E,,combined,121,converging
+E,,combined,122,converging
+E,,combined,123,cycling
+E,,combined,124,converging
+E,,combined,125,cycling
+E,,combined,126,converging
+E,,combined,127,converging
+E,,combined,128,converging
+E,,combined,129,converging
+E,,combined,130,excluded
+E,,combined,131,cycling
+E,,combined,132,excluded
+E,,combined,133,converging
+E,,combined,134,converging
+E,,combined,135,cycling
+E,,combined,136,converging
+E,,combined,137,cycling
+E,,combined,138,converging
+E,,combined,139,converging
+E,,combined,140,cycling
+E,,combined,141,converging
+E,,combined,142,cycling
+E,,combined,143,converging
+E,,combined,144,converging
+E,,combined,145,cycling
+E,,combined,146,converging
+E,,combined,147,converging
+E,,combined,148,cycling
+E,,combined,149,converging
+E,,combined,150,excluded
+E,,combined,151,converging
+E,,combined,152,converging
+E,,combined,153,excluded
+E,,combined,154,converging
+E,,combined,155,converging
+E,,combined,156,converging
+E,,combined,157,converging
+E,,combined,158,converging
+E,,combined,159,converging
+E,,combined,160,converging
+E,,combined,161,cycling
+E,,combined,162,converging
+E,,combined,163,cycling
+E,,combined,164,converging
+E,,combined,165,converging
+E,,combined,166,converging
+E,,combined,167,converging
+E,,combined,168,converging
+E,,combined,169,converging
+E,,combined,170,converging
+E,,combined,171,converging
+E,,combined,172,converging
+E,,combined,173,converging
+E,,combined,174,converging
+E,,combined,175,cycling
+E,,combined,176,cycling
+E,,combined,177,cycling
+E,,combined,178,converging
+E,,combined,179,converging
+E,,combined,180,converging
+E,,combined,181,excluded
+E,,combined,182,converging
+E,,combined,183,converging
+E,,combined,184,cycling
+E,,combined,185,converging
+E,,combined,186,converging
+E,,combined,187,converging
+E,,combined,188,converging
+E,,combined,189,converging
+E,,combined,190,converging
+E,,combined,191,converging
+E,,combined,192,converging
+E,,combined,193,cycling
+E,,combined,194,converging
+E,,combined,195,converging
+E,,combined,196,converging
+E,,combined,197,cycling
+E,,combined,198,cycling
+E,,combined,199,excluded
+E,,large,0,cycling
+E,,large,1,cycling
+E,,large,2,converging
+E,,large,3,cycling
+E,,large,4,converging
+E,,large,5,converging
+E,,large,6,converging
+E,,large,7,converging
+E,,large,8,converging
+E,,large,9,cycling
+E,,large,10,converging
+E,,large,11,converging
+E,,large,12,converging
+E,,large,13,converging
+E,,large,14,converging
+E,,large,15,converging
+E,,large,16,converging
+E,,large,17,converging
+E,,large,18,converging
+E,,large,19,converging
+E,,large,20,converging
+E,,large,21,converging
+E,,large,22,converging
+E,,large,23,converging
+E,,large,24,converging
+E,,large,25,converging
+E,,large,26,converging
+E,,large,27,converging
+E,,large,28,converging
+E,,large,29,converging
+E,,large,30,converging
+E,,large,31,converging
+E,,large,32,converging
+E,,large,33,converging
+E,,large,34,converging
+E,,large,35,converging
+E,,large,36,converging
+E,,large,37,converging
+E,,large,38,converging
+E,,large,39,converging
+E,,large,40,converging
+E,,large,41,converging
+E,,large,42,converging
+E,,large,43,converging
+E,,large,44,converging
+E,,large,45,converging
+E,,large,46,converging
+E,,large,47,converging
+E,,large,48,converging
+E,,large,49,converging
+E,,large,50,converging
+E,,large,51,converging
+E,,large,52,converging
+E,,large,53,converging
+E,,large,54,converging
+E,,large,55,converging
+E,,large,56,converging
+E,,large,57,converging
+E,,large,58,converging
+E,,large,59,converging
+E,,large,60,converging
+E,,large,61,converging
+E,,large,62,cycling
+E,,large,63,converging
+E,,large,64,converging
+E,,large,65,converging
+E,,large,66,converging
+E,,large,67,converging
+E,,large,68,converging
+E,,large,69,converging
+E,,large,70,converging
+E,,large,71,converging
+E,,large,72,converging
+E,,large,73,converging
+E,,large,74,converging
+E,,large,75,converging
+E,,large,76,converging
+E,,large,77,converging
+E,,large,78,converging
+E,,large,79,converging
+E,,large,80,converging
+E,,large,81,converging
+E,,large,82,converging
+E,,large,83,converging
+E,,large,84,converging
+E,,large,85,converging
+E,,large,86,converging
+E,,large,87,converging
+E,,large,88,converging
+E,,large,89,converging
+E,,large,90,converging
+E,,large,91,converging
+E,,large,92,converging
+E,,large,93,converging
+E,,large,94,converging
+E,,large,95,converging
+E,,large,96,converging
+E,,large,97,converging
+E,,large,98,converging
+E,,large,99,converging
+E,,large,100,converging
+E,,large,101,converging
+E,,large,102,converging
+E,,large,103,converging
+E,,large,104,converging
+E,,large,105,converging
+E,,large,106,converging
+E,,large,107,converging
+E,,large,108,converging
+E,,large,109,converging
+E,,large,110,converging
+E,,large,111,converging
+E,,large,112,converging
+E,,large,113,converging
+E,,large,114,converging
+E,,large,115,converging
+E,,large,116,converging
+E,,large,117,converging
+E,,large,118,converging
+E,,large,119,converging
+E,,large,120,cycling
+E,,large,121,converging
+E,,large,122,cycling
+E,,large,123,converging
+E,,large,124,converging
+E,,large,125,converging
+E,,large,126,cycling
+E,,large,127,converging
+E,,large,128,converging
+E,,large,129,converging
+E,,large,130,cycling
+E,,large,131,converging
+E,,large,132,cycling
+E,,large,133,converging
+E,,large,134,converging
+E,,large,135,converging
+E,,large,136,cycling
+E,,large,137,converging
+E,,large,138,converging
+E,,large,139,converging
+E,,large,140,converging
+E,,large,141,converging
+E,,large,142,converging
+E,,large,143,converging
+E,,large,144,converging
+E,,large,145,converging
+E,,large,146,converging
+E,,large,147,converging
+E,,large,148,converging
+E,,large,149,converging
+E,,large,150,converging
+E,,large,151,converging
+E,,large,152,converging
+E,,large,153,converging
+E,,large,154,converging
+E,,large,155,converging
+E,,large,156,converging
+E,,large,157,converging
+E,,large,158,cycling
+E,,large,159,converging
+E,,large,160,converging
+E,,large,161,converging
+E,,large,162,converging
+E,,large,163,converging
+E,,large,164,converging
+E,,large,165,converging
+E,,large,166,converging
+E,,large,167,converging
+E,,large,168,converging
+E,,large,169,converging
+E,,large,170,converging
+E,,large,171,converging
+E,,large,172,converging
+E,,large,173,converging
+E,,large,174,cycling
+E,,large,175,converging
+E,,large,176,cycling
+E,,large,177,converging
+E,,large,178,converging
+E,,large,179,converging
+E,,large,180,converging
+E,,large,181,converging
+E,,large,182,converging
+E,,large,183,converging
+E,,large,184,converging
+E,,large,185,converging
+E,,large,186,converging
+E,,large,187,converging
+E,,large,188,cycling
+E,,large,189,converging
+E,,large,190,converging
+E,,large,191,cycling
+E,,large,192,converging
+E,,large,193,converging
+E,,large,194,converging
+E,,large,195,converging
+E,,large,196,converging
+E,,large,197,converging
+E,,large,198,converging
+E,,large,199,converging
+E,,large,200,converging
+E,,large,201,converging
+E,,large,202,converging
+E,,large,203,converging
+E,,large,204,converging
+E,,large,205,converging
+E,,large,206,converging
+E,,large,207,converging
+E,,large,208,converging
+E,,large,209,converging
+E,,large,210,converging
+E,,large,211,converging
+E,,large,212,converging
+E,,large,213,cycling
+E,,large,214,converging
+E,,large,215,cycling
+E,,large,216,converging
+E,,large,217,converging
+E,,large,218,converging
+E,,large,219,converging
+E,,large,220,converging
+E,,large,221,converging
+E,,large,222,converging
+E,,large,223,converging
+E,,large,224,converging
+E,,large,225,converging
+E,,large,226,converging
+E,,large,227,converging
+E,,large,228,converging
+E,,large,229,converging
+E,,large,230,converging
+E,,large,231,converging
+E,,large,232,converging
+E,,large,233,converging
+E,,large,234,converging
+E,,large,235,converging
+E,,large,236,converging
+E,,large,237,converging
+E,,large,238,converging
+E,,large,239,converging
+E,,large,240,converging
+E,,large,241,converging
+E,,large,242,converging
+E,,large,243,converging
+E,,large,244,converging
+E,,large,245,converging
+E,,large,246,converging
+E,,large,247,converging
+E,,large,248,converging
+E,,large,249,converging
+E,,large,250,converging
+E,,large,251,converging
+E,,large,252,cycling
+E,,large,253,converging
+E,,large,254,converging
+E,,large,255,converging
+E,,large,256,converging
+E,,large,257,converging
+E,,large,258,converging
+E,,large,259,converging
+E,,large,260,converging
+E,,large,261,converging
+E,,large,262,converging
+E,,large,263,converging
+E,,large,264,converging
+E,,large,265,converging
+E,,large,266,converging
+E,,large,267,converging
+E,,large,268,converging
+E,,large,269,converging
+E,,large,270,converging
+E,,large,271,converging
+E,,large,272,converging
+E,,large,273,converging
+E,,large,274,converging
+E,,large,275,converging
+E,,large,276,converging
+E,,large,277,cycling
+E,,large,278,cycling
+E,,large,279,converging
+E,,large,280,converging
+E,,large,281,converging
+E,,large,282,converging
+E,,large,283,converging
+E,,large,284,cycling
+E,,large,285,converging
+E,,large,286,converging
+E,,large,287,cycling
+E,,large,288,converging
+E,,large,289,converging
+E,,large,290,converging
+E,,large,291,converging
+E,,large,292,converging
+E,,large,293,converging
+E,,large,294,converging
+E,,large,295,converging
+E,,large,296,converging
+E,,large,297,converging
+E,,large,298,cycling
+E,,large,299,converging
+E,,large,300,converging
+E,,large,301,converging
+E,,large,302,converging
+E,,large,303,converging
+E,,large,304,converging
+E,,large,305,converging
+E,,large,306,converging
+E,,large,307,converging
+E,,large,308,converging
+E,,large,309,converging
+E,,large,310,converging
+E,,large,311,converging
+E,,large,312,converging
+E,,large,313,converging
+E,,large,314,converging
+E,,large,315,converging
+E,,large,316,converging
+E,,large,317,converging
+E,,large,318,converging
+E,,large,319,converging
+E,,large,320,converging
+E,,large,321,cycling
+E,,large,322,converging
+E,,large,323,converging
+E,,large,324,converging
+E,,large,325,converging
+E,,large,326,converging
+E,,large,327,converging
+E,,large,328,converging
+E,,large,329,converging
+E,,large,330,converging
+E,,large,331,converging
+E,,large,332,converging
+E,,large,333,converging
+E,,large,334,converging
+E,,large,335,cycling
+E,,large,336,cycling
+E,,large,337,converging
+E,,large,338,converging
+E,,large,339,converging
+E,,large,340,converging
+E,,large,341,converging
+E,,large,342,converging
+E,,large,343,converging
+E,,large,344,converging
+E,,large,345,converging
+E,,large,346,converging
+E,,large,347,cycling
+E,,large,348,converging
+E,,large,349,converging
+E,,large,350,converging
+E,,large,351,converging
+E,,large,352,converging
+E,,large,353,converging
+E,,large,354,converging
+E,,large,355,converging
+E,,large,356,converging
+E,,large,357,converging
+E,,large,358,converging
+E,,large,359,cycling
+E,,large,360,converging
+E,,large,361,converging
+E,,large,362,converging
+E,,large,363,converging
+E,,large,364,converging
+E,,large,365,converging
+E,,large,366,converging
+E,,large,367,converging
+E,,large,368,converging
+E,,large,369,converging
+E,,large,370,converging
+E,,large,371,converging
+E,,large,372,converging
+E,,large,373,cycling
+E,,large,374,converging
+E,,large,375,converging
+E,,large,376,converging
+E,,large,377,converging
+E,,large,378,converging
+E,,large,379,converging
+E,,large,380,converging
+E,,large,381,converging
+E,,large,382,converging
+E,,large,383,converging
+E,,large,384,converging
+E,,large,385,cycling
+E,,large,386,converging
+E,,large,387,converging
+E,,large,388,converging
+E,,large,389,converging
+E,,large,390,converging
+E,,large,391,converging
+E,,large,392,converging
+E,,large,393,cycling
+E,,large,394,converging
+E,,large,395,converging
+E,,large,396,converging
+E,,large,397,converging
+E,,large,398,converging
+E,,large,399,converging

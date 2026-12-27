@@ -1,0 +1,147 @@
+network,case,reported_devices,reported_devices_locked,random_draws_without_cycle_of_5,counter_devices,counter_devices_locked
+Nordic,1,29,no cycle,0,23,no cycle
+Nordic,16,10,no cycle,0,10,no cycle
+Nordic,19,5,no cycle,0,5,no cycle
+Nordic,26,6,no cycle,0,8,cycle
+Nordic,28,18,cycle,4,31,no cycle
+Nordic,42,19,no cycle,0,13,no cycle
+Nordic,53,4,no cycle,0,4,no cycle
+Nordic,56,9,cycle,0,6,cycle
+Nordic,57,1,cycle,0,1,cycle
+Nordic,66,10,no cycle,0,9,no cycle
+Nordic,68,3,no cycle,0,3,no cycle
+Nordic,72,14,no cycle,0,9,no cycle
+Nordic,80,4,no cycle,0,4,no cycle
+Nordic,83,5,no cycle,0,13,no cycle
+Nordic,86,24,no cycle,0,24,no cycle
+Nordic,89,11,no cycle,0,9,no cycle
+Nordic,93,21,no cycle,0,14,cycle
+Nordic,95,10,no cycle,0,10,no cycle
+Nordic,103,6,no cycle,0,7,no cycle
+Nordic,104,6,no cycle,0,7,no cycle
+Nordic,108,1,no cycle,0,1,no cycle
+Nordic,116,5,cycle,0,6,no cycle
+Nordic,118,1,no cycle,1,1,no cycle
+Nordic,127,17,no cycle,0,6,no cycle
+Nordic,129,1,no cycle,1,1,no cycle
+Nordic,131,3,no cycle,0,3,no cycle
+Nordic,133,5,no cycle,0,6,no cycle
+Nordic,136,19,no cycle,5,13,no cycle
+Nordic,142,1,no cycle,1,1,no cycle
+Nordic,147,4,no cycle,0,4,no cycle
+Nordic,150,5,no cycle,0,6,no cycle
+Nordic,153,1,no cycle,1,2,no cycle
+Nordic,158,7,no cycle,0,7,no cycle
+Nordic,160,4,no cycle,0,4,no cycle
+Nordic,162,2,no cycle,0,2,no cycle
+Nordic,163,32,cycle,0,21,cycle
+Nordic,164,5,no cycle,0,5,no cycle
+Nordic,173,32,no cycle,0,16,no cycle
+Nordic,186,1,no cycle,2,14,no cycle
+Nordic,188,7,no cycle,0,7,no cycle
+Nordic,192,5,no cycle,0,5,no cycle
+Nordic,199,7,no cycle,0,7,no cycle
+Nordic,206,23,no cycle,2,23,no cycle
+Nordic,208,1,no cycle,2,1,no cycle
+Nordic,211,7,cycle,0,7,cycle
+Nordic,213,6,cycle,0,7,no cycle
+Nordic,220,3,no cycle,0,4,no cycle
+Nordic,226,4,no cycle,0,5,no cycle
+Nordic,227,13,cycle,0,13,cycle
+Nordic,251,1,no cycle,0,1,no cycle
+Nordic,253,26,no cycle,4,26,no cycle
+Nordic,254,11,cycle,0,11,cycle
+Nordic,262,4,no cycle,0,4,no cycle
+Nordic,266,35,no cycle,0,28,no cycle
+Nordic,276,34,no cycle,0,26,no cycle
+Nordic,277,23,no cycle,0,5,no cycle
+Nordic,280,19,no cycle,5,15,no cycle
+Nordic,285,6,no cycle,0,6,no cycle
+Nordic,305,6,cycle,0,6,cycle
+Nordic,309,32,no cycle,0,32,no cycle
+Nordic,310,1,no cycle,0,1,no cycle
+Nordic,313,1,no cycle,0,1,no cycle
+Nordic,324,26,no cycle,2,14,no cycle
+Nordic,325,8,cycle,0,5,cycle
+Nordic,332,3,no cycle,0,5,no cycle
+Nordic,334,26,no cycle,0,17,no cycle
+Nordic,341,25,no cycle,3,15,no cycle
+Nordic,343,1,no cycle,1,1,no cycle
+Nordic,360,12,no cycle,0,10,no cycle
+Nordic,367,8,no cycle,0,8,no cycle
+Nordic,368,1,no cycle,0,1,no cycle
+Nordic,379,16,no cycle,0,2,no cycle
+Nordic,380,23,no cycle,0,14,no cycle
+Nordic,384,3,no cycle,0,3,no cycle
+Nordic,386,9,no cycle,0,9,no cycle
+Nordic,388,4,no cycle,0,4,no cycle
+Nordic,393,20,no cycle,0,7,no cycle
+Nordic,398,8,no cycle,0,8,cycle
+Nordic,405,18,no cycle,5,8,no cycle
+Nordic,406,1,no cycle,4,1,no cycle
+Nordic,408,10,no cycle,4,5,no cycle
+Nordic,411,7,cycle,0,8,cycle
+Nordic,416,7,cycle,0,6,cycle
+Nordic,430,5,no cycle,0,5,no cycle
+Nordic,431,21,no cycle,0,13,no cycle
+Nordic,450,3,no cycle,0,4,no cycle
+Nordic,454,1,no cycle,0,1,no cycle
+Nordic,459,1,no cycle,2,1,no cycle
+Nordic,464,10,cycle,0,10,cycle
+Nordic,466,12,cycle,0,12,cycle
+Nordic,473,1,no cycle,0,1,no cycle
+Nordic,485,19,no cycle,0,19,no cycle
+Nordic,494,3,no cycle,0,3,no cycle
+Nordic,497,6,no cycle,0,6,no cycle
+Nordic without switched shunts,8,5,no cycle,0,9,cycle
+Nordic without switched shunts,20,2,no cycle,1,2,no cycle
+Nordic without switched shunts,27,6,no cycle,0,6,no cycle
+Nordic without switched shunts,52,1,no cycle,0,1,no cycle
+Nordic without switched shunts,58,3,cycle,0,4,no cycle
+Nordic without switched shunts,65,14,no solution,0,11,no solution
+Nordic without switched shunts,84,1,no cycle,1,1,no cycle
+Nordic without switched shunts,85,1,no cycle,0,2,no cycle
+Nordic without switched shunts,95,8,cycle,0,7,cycle
+Nordic without switched shunts,98,26,no cycle,0,23,no cycle
+combined,1,3,no cycle,0,23,no cycle
+combined,2,108,no cycle,0,72,no cycle
+combined,5,42,cycle,0,41,cycle
+combined,6,2,no cycle,0,53,no cycle
+combined,8,8,cycle,0,58,cycle
+combined,25,92,no cycle,0,42,no cycle
+combined,33,27,cycle,0,38,no cycle
+combined,34,12,cycle,0,23,cycle
+combined,37,27,no cycle,1,31,no cycle
+combined,40,93,no cycle,0,66,no cycle
+combined,41,9,no cycle,1,49,cycle
+combined,57,98,no cycle,5,27,no cycle
+combined,61,40,no cycle,0,50,no cycle
+combined,65,3,no cycle,0,24,no cycle
+combined,67,112,no cycle,0,101,no cycle
+combined,73,9,cycle,4,45,no cycle
+combined,75,49,cycle,2,57,no cycle
+combined,81,10,cycle,0,34,cycle
+combined,86,130,no cycle,0,64,cycle
+combined,93,40,cycle,1,38,cycle
+combined,116,80,cycle,0,50,cycle
+combined,119,102,no cycle,0,60,no cycle
+combined,120,51,cycle,0,47,cycle
+combined,122,78,no cycle,0,32,cycle
+combined,125,7,no cycle,0,5,cycle
+combined,126,2,no cycle,3,10,no cycle
+combined,133,114,no cycle,0,65,no cycle
+combined,143,102,no cycle,0,57,cycle
+combined,147,4,no cycle,1,27,no cycle
+combined,148,91,no cycle,0,64,no cycle
+combined,149,75,no cycle,4,32,cycle
+combined,150,97,no cycle,0,62,no cycle
+combined,160,31,cycle,0,53,no cycle
+combined,168,57,cycle,4,40,no cycle
+combined,172,2,no cycle,3,25,cycle
+combined,174,92,no cycle,0,41,no cycle
+combined,182,5,cycle,0,22,no cycle
+combined,184,60,cycle,0,50,cycle
+combined,193,10,no cycle,0,86,no cycle
+combined,196,115,no cycle,0,95,cycle
+combined,197,76,no cycle,0,24,no cycle
+combined,199,92,no cycle,0,76,no cycle
